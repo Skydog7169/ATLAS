@@ -181,8 +181,12 @@
       "iso": "BFA",
       "date": null,
       "type": "general",
-      "note": "There is no election date. The military government has postponed elections, with only a general target of 2029.",
+      "note": "No election scheduled; the May 2024 transition charter extended military rule to July 2029, and no election date has been set.",
       "sources": [
+        {
+          "name": "BTI 2026 Burkina Faso Country Report",
+          "url": "https://bti-project.org/en/reports/country-report/BFA"
+        },
         {
           "name": "BTI 2026 Burkina Faso Country Dashboard",
           "url": "https://bti-project.org/en/reports/country-dashboard/BFA"
@@ -192,7 +196,7 @@
           "url": "https://en.wikipedia.org/wiki/List_of_next_general_elections"
         }
       ],
-      "verified": "2026-10-19"
+      "verified": "2026-11-30"
     },
     {
       "iso": "BGD",
@@ -208,10 +212,14 @@
     },
     {
       "iso": "BGR",
-      "date": "2026-10-25",
-      "type": "presidential",
-      "note": "First round. If no candidate wins 50% of the vote, a runoff will be held on November 1, 2026. Date set by the National Assembly on July 29, 2026.",
+      "date": "2030-06-30",
+      "type": "legislative",
+      "note": "The 2026 presidential election has already taken place. The next regular parliamentary election must be held by June 30, 2030; no date has been set yet.",
       "sources": [
+        {
+          "name": "Wikipedia – Next Bulgarian parliamentary election",
+          "url": "https://en.wikipedia.org/wiki/Next_Bulgarian_parliamentary_election"
+        },
         {
           "name": "Sofia Globe",
           "url": "https://sofiaglobe.com/2026/07/29/bulgaria-sets-october-25-date-for-2026-presidential-elections/"
@@ -221,7 +229,8 @@
           "url": "https://en.wikipedia.org/wiki/List_of_next_general_elections"
         }
       ],
-      "verified": "2026-10-19"
+      "verified": "2026-11-30",
+      "deadline": true
     },
     {
       "iso": "BHR",
@@ -297,10 +306,14 @@
     },
     {
       "iso": "BRA",
-      "date": "2026-10-25",
-      "type": "presidential",
-      "note": "Second-round runoff between Flávio Bolsonaro and Lula; first round held 2026-10-04",
+      "date": "2030-10-06",
+      "type": "general",
+      "note": "The 2026 election ended with the runoff on 2026-10-25. The next general election falls on the constitutionally fixed first Sunday of October 2030, with a possible runoff on 2030-10-27. No official sou",
       "sources": [
+        {
+          "name": "Wikipedia – 2026 Brazilian general election",
+          "url": "https://en.wikipedia.org/wiki/2026_Brazilian_general_election"
+        },
         {
           "name": "Council on Foreign Relations",
           "url": "https://www.cfr.org/articles/brazils-2026-election-what-to-know-and-whats-at-stake"
@@ -314,7 +327,7 @@
           "url": "https://en.wikipedia.org/wiki/List_of_next_general_elections"
         }
       ],
-      "verified": "2026-10-19"
+      "verified": "2026-11-30"
     },
     {
       "iso": "BRB",
@@ -395,10 +408,14 @@
     },
     {
       "iso": "CHE",
-      "date": "2026-12",
+      "date": "2026-12-09",
       "type": "presidential",
-      "note": "Federal Assembly elects the 2027 President during the December winter session; exact day not confirmed in search results (expected 2026-12-09)",
+      "note": "United Federal Assembly fills a Federal Council seat, then elects the President for 2027. Ignazio Cassis is expected to be elected.",
       "sources": [
+        {
+          "name": "admin.ch – Federal Council elections on 9 December",
+          "url": "https://www.admin.ch/en/federal-council-elections-9-december-2026"
+        },
         {
           "name": "Wikipedia – Bundespräsident (Schweiz)",
           "url": "https://de.wikipedia.org/wiki/Bundespr%C3%A4sident_(Schweiz)"
@@ -408,7 +425,7 @@
           "url": "https://en.wikipedia.org/wiki/List_of_next_general_elections"
         }
       ],
-      "verified": "2026-10-19"
+      "verified": "2026-11-30"
     },
     {
       "iso": "CHL",
@@ -457,15 +474,20 @@
     },
     {
       "iso": "CMR",
-      "date": "2026-12-20",
+      "date": "2027-02-07",
       "type": "legislative",
       "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/10/cameroon-sets-date-for-twice-delayed-legislative-and-local-elections"
+        },
         {
           "name": "Wikipedia: List of next general elections",
           "url": "https://en.wikipedia.org/wiki/List_of_next_general_elections"
         }
       ],
-      "verified": "2026-10-08"
+      "verified": "2026-11-30",
+      "note": "Legislative and local elections set by presidential decree on 2026-11-09; delayed from December 2026"
     },
     {
       "iso": "COD",
@@ -529,10 +551,14 @@
     },
     {
       "iso": "CPV",
-      "date": "2026-11-15",
-      "type": "presidential",
-      "note": "First round of the presidential election. The legislative election was held on 17 May 2026.",
+      "date": "2031",
+      "type": "legislative",
+      "note": "Both 2026 votes are over. Under the five-year term, the next legislative election is due in 2031, but no date has been set.",
       "sources": [
+        {
+          "name": "Observador",
+          "url": "https://observador.pt/2026/01/19/cabo-verde-realiza-eleicoes-legislativas-a-17-de-maio-e-presidenciais-a-15-de-novembro/"
+        },
         {
           "name": "Lusa",
           "url": "https://www.lusa.pt/lusofonia/article/2026-01-19/46382037/cabo-verde-realiza-elei%C3%A7%C3%B5es-legislativas-a-17-de-maio-e-presidenciais-a-15-de-novembro"
@@ -542,7 +568,7 @@
           "url": "https://en.wikipedia.org/wiki/List_of_next_general_elections"
         }
       ],
-      "verified": "2026-10-19"
+      "verified": "2026-11-30"
     },
     {
       "iso": "CRI",
@@ -696,11 +722,32 @@
       "verified": "2026-10-08"
     },
     {
-      "iso": "ESP",
-      "date": "2026-11-29",
+      "iso": "ESH",
+      "date": null,
       "type": "legislative",
-      "note": "Snap general election announced by Pedro Sánchez on 5 Oct 2026",
       "sources": [
+        {
+          "name": "Maroc.ma – Morocco's 2026 Legislative Elections",
+          "url": "https://maroc.ma/en/moroccos-2026-legislative-elections"
+        },
+        {
+          "name": "Wikipedia: List of next general elections",
+          "url": "https://en.wikipedia.org/wiki/List_of_next_general_elections"
+        }
+      ],
+      "verified": "2026-11-30",
+      "note": "Western Sahara holds no national elections of its own. Morocco held legislative elections, including in the territory it administers, on 2026-09-23. No date has been announced for the next one, which "
+    },
+    {
+      "iso": "ESP",
+      "date": "2030",
+      "type": "legislative",
+      "note": "Snap general election held 29 Nov 2026; next due by end of 4-year term in late 2030",
+      "sources": [
+        {
+          "name": "Wikipedia – 2026 Spanish general election",
+          "url": "https://en.wikipedia.org/wiki/2026_Spanish_general_election"
+        },
         {
           "name": "La Moncloa",
           "url": "https://www.lamoncloa.gob.es/lang/en/presidente/news/paginas/2026/20261005-institutional-statement.aspx"
@@ -710,7 +757,8 @@
           "url": "https://en.wikipedia.org/wiki/List_of_next_general_elections"
         }
       ],
-      "verified": "2026-10-19"
+      "verified": "2026-11-30",
+      "deadline": true
     },
     {
       "iso": "EST",
@@ -848,8 +896,12 @@
       "iso": "GMB",
       "date": "2026-12-05",
       "type": "presidential",
-      "note": "The electoral commission set the presidential vote for 5 December 2026 and parliamentary elections for 10 April 2027.",
+      "note": "Presidential vote is still set for 5 December 2026; parliamentary elections follow on 10 April 2027.",
       "sources": [
+        {
+          "name": "allAfrica.com",
+          "url": "https://allafrica.com/stories/202611300083.html"
+        },
         {
           "name": "Channels Television",
           "url": "https://www.channelstv.com/2025/10/09/gambia-sets-december-2026-presidential-election-date/"
@@ -859,14 +911,18 @@
           "url": "https://en.wikipedia.org/wiki/List_of_next_general_elections"
         }
       ],
-      "verified": "2026-10-19"
+      "verified": "2026-11-30"
     },
     {
       "iso": "GNB",
-      "date": null,
-      "type": "general",
-      "note": "On 8 Oct 2026 the PM said the 6 Dec 2026 presidential and legislative elections would be delayed; no new date has been set",
+      "date": "2028-11-26",
+      "type": "presidential",
+      "note": "Junta announced on 26 Nov 2026 that the vote is postponed from 6 Dec 2026 to 26 Nov 2028",
       "sources": [
+        {
+          "name": "allAfrica.com",
+          "url": "https://allafrica.com/view/group/main/main/id/00098971.html"
+        },
         {
           "name": "Reuters via Internazionale",
           "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/10/08/guinea-bissau-to-delay-elections-following-last-year-s-coup"
@@ -876,7 +932,7 @@
           "url": "https://en.wikipedia.org/wiki/List_of_next_general_elections"
         }
       ],
-      "verified": "2026-10-19"
+      "verified": "2026-11-30"
     },
     {
       "iso": "GNQ",
