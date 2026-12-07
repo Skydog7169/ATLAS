@@ -19,6 +19,18 @@
     "summary": "Daily protests outside parliament in Tbilisi began in late November 2024 after Georgian Dream froze EU accession talks following a disputed election. The government responded with riot police, new laws restricting assembly, media and NGOs, and prosecutions of opposition leaders, journalists and protesters. By October 2026 the ruling party was seeking a Constitutional Court ban on the main opposition parties while nightly rallies continued.",
     "history": [
       {
+        "date": "2026-12-07",
+        "intensity": "medium",
+        "status": "On 21 October 2026 Georgia's Constitutional Court began hearings in Batumi on Georgian Dream's lawsuit to ban five main pro-Western opposition parties. Opposition figure Nika Gvaramia said the parties would ask the European Court of Human Rights to block any ban, and Western partners warned that a ban would cross a red line. Nightly protests outside parliament in Tbilisi were continuing in mid-October, but this check could not confirm a verdict or later events.",
+        "sources": [
+          {
+            "name": "Jamestown Foundation – Georgia's Constitutional Court Weighs Ruling Party's Bid to Ban Main Opposition Parties",
+            "url": "https://jamestown.org/georgias-constitutional-court-weighs-ruling-partys-bid-to-ban-main-opposition-parties/"
+          }
+        ],
+        "confidence": "low"
+      },
+      {
         "date": "2026-10-19",
         "intensity": "medium",
         "status": "As of mid-October 2026 protesters have gathered outside parliament for roughly 690 consecutive days, and the 44th weekly Saturday march on 17 October demanded the release of around 150 people civil society counts as prisoners of conscience, including journalist Mzia Amaglobeli. The Constitutional Court accepted Georgian Dream's lawsuit to ban five opposition parties on 13 October and opens hearings in Batumi on 21-23 October; a judge resigned after being refused recusal. On 19 October a journalist was jailed for 30 days for criticising government figures online.",
@@ -54,8 +66,7 @@
         ],
         "confidence": "medium"
       }
-    ],
-    "lastChecked": "2026-10-19"
+    ]
   },
   {
     "id": "madagascar-gen-z-uprising-coup",
@@ -77,6 +88,26 @@
     "trigger": "Youth protests over chronic water and electricity cuts began in Antananarivo on 25 September 2025 and escalated into demands for Rajoelina's resignation.",
     "summary": "Gen Z-led demonstrations over power and water outages in late September 2025 grew into a nationwide uprising; the elite CAPSAT unit sided with protesters, Rajoelina fled abroad, and Colonel Michael Randrianirina was sworn in as transitional president on 17 October 2025. The African Union suspended Madagascar and the UN condemned the takeover. A military-led transition now runs to elections promised by 2027, while activists accuse the new authorities of reverting to repression.",
     "history": [
+      {
+        "date": "2026-12-07",
+        "intensity": "medium",
+        "status": "As of 7 December 2026 Col. Michael Randrianirina's military-led transition is still in power. On 25-26 November 2026 the National Assembly replaced Speaker Siteny Randrianasoloniaiko with a member of the VFM grouping, which supports the transitional president, as parties realigned ahead of elections; Randrianirina denied interfering. A constitutional referendum is planned for mid-2027 and a presidential vote later that year. Gen Z activists still accuse the authorities of repression.",
+        "sources": [
+          {
+            "name": "Bloomberg",
+            "url": "https://www.bloomberg.com/news/articles/2026-11-26/madagascar-names-new-speaker-as-parties-realign-before-election"
+          },
+          {
+            "name": "Wikipedia – 2027 Malagasy presidential election",
+            "url": "https://en.wikipedia.org/wiki/2027_Malagasy_presidential_election"
+          },
+          {
+            "name": "France 24 / AFP",
+            "url": "https://www.france24.com/en/live-news/20260924-madagascar-s-gen-z-betrayed-after-ushering-in-new-rule"
+          }
+        ],
+        "confidence": "medium"
+      },
       {
         "date": "2026-10-19",
         "intensity": "medium",
@@ -109,8 +140,7 @@
         ],
         "confidence": "high"
       }
-    ],
-    "lastChecked": "2026-10-19"
+    ]
   },
   {
     "id": "serbia-anti-corruption-protests",
@@ -131,6 +161,18 @@
     "trigger": "The collapse of a railway station canopy in Novi Sad on 1 November 2024 killed 16 people and set off student-led protests against corruption and state capture.",
     "summary": "Student-led demonstrations against corruption and the rule of President Aleksandar Vučić have continued almost without interruption since November 2024, becoming the largest protest movement in Serbia's post-Milošević history. Prime Minister Milos Vučević resigned in January 2025, and the movement's central demand became a snap election. Vučić resigned as president on 27 September 2026 to run for prime minister in a snap parliamentary election on 25 October 2026, which the students are contesting with their own list.",
     "history": [
+      {
+        "date": "2026-12-07",
+        "intensity": "low",
+        "status": "Serbia held its snap parliamentary election on 25 October 2026. Preliminary figures from the Republic Electoral Commission gave the student-backed 'Student List – Students Are Winning' 53.0% of the vote and 140 of 250 seats, enough to govern alone. Turnout was 69%, the highest this century. Vucic's United Serbia held on in smaller south-eastern municipalities, but the result removed him from power. Observers recorded an uneven playing field, including misuse of public resources and one-sided media coverage. No details on certified results or government formation were found up to 7 December.",
+        "sources": [
+          {
+            "name": "Friedrich Naumann Foundation – Serbia: Parliamentary Elections 2026: Student List Wins Majority",
+            "url": "https://www.freiheit.org/western-balkans/students-win"
+          }
+        ],
+        "confidence": "medium"
+      },
       {
         "date": "2026-10-19",
         "intensity": "medium",
@@ -163,8 +205,7 @@
         ],
         "confidence": "high"
       }
-    ],
-    "lastChecked": "2026-10-19"
+    ]
   },
   {
     "id": "iran-2025-26-uprising-crackdown",
@@ -185,6 +226,18 @@
     "trigger": "Protests over currency collapse and economic hardship began in late December 2025 and spread nationwide into the largest anti-government uprising since 1979.",
     "summary": "Economic protests that began in December 2025 escalated in January 2026 into a nationwide uprising, met by live fire, an internet blackout and mass arrests; activist groups documented more than 7,000 deaths and over 26,000 detentions, while state TV acknowledged 3,117 dead. Through 2026 the judiciary has conducted mass trials and executions of detained protesters. Sporadic protests, notably by retirees and workers, continue despite the repression.",
     "history": [
+      {
+        "date": "2026-12-07",
+        "intensity": "medium",
+        "status": "Iran International reported on 8 November 2026 that three more men detained over the January 2026 protests were executed in Karaj. Days earlier, on 5 November, it reported that two more protesters had been sentenced to death. Norway-based Iran Human Rights counted at least 81 executions on political charges from January to the end of October 2026, including 32 protesters. Street protests remain far smaller than in January, and security remains heavy.",
+        "sources": [
+          {
+            "name": "Iran International – Iran executes three more protesters in Karaj (8 Nov 2026)",
+            "url": "https://www.iranintl.com/en/202611088895"
+          }
+        ],
+        "confidence": "low"
+      },
       {
         "date": "2026-10-18",
         "intensity": "medium",
@@ -217,8 +270,7 @@
         ],
         "confidence": "medium"
       }
-    ],
-    "lastChecked": "2026-10-19"
+    ]
   },
   {
     "id": "tunisia-anti-saied-protests",
@@ -239,6 +291,26 @@
     "trigger": "Prolonged power and water cuts during a summer 2026 heatwave, alongside unemployment and a crackdown on critics, brought Tunisians onto the streets in July 2026.",
     "summary": "Protests over blackouts, water shortages and joblessness spread across Tunisian cities from July 2026, with tyres burned in some towns, and turned into calls for President Kais Saied to go. In mid-September unemployed graduates in Sidi Bouzid, Kasserine and Gabes demanded public-sector hiring. On 17 October 2026 the UGTT union, opposition parties and civil society staged the biggest anti-Saied march in years in Tunis.",
     "history": [
+      {
+        "date": "2026-12-07",
+        "intensity": "medium",
+        "status": "Anti-Saied protests continued after the 17 October 2026 march in Tunis, which Reuters called the biggest in years. On 29 November 2026 several hundred people marched in Sfax under the slogan \"Another Tunisia is possible\" against the rising cost of living and the erosion of civil liberties, AFP reported. Fuel tanker drivers planned a strike for 23–25 November. The UGTT has said since September that it will hold a general strike but has not yet done so.",
+        "sources": [
+          {
+            "name": "Malay Mail (AFP): Tunisians rally over cost of living, weakening civil liberties (30 Nov 2026)",
+            "url": "https://www.malaymail.com/news/world/2026/11/30/tunisians-rally-over-cost-of-living-weakening-civil-liberties/245290"
+          },
+          {
+            "name": "Reuters via US News: Tunisians Stage Biggest Protest in Years Against President Saied (17 Oct 2026)",
+            "url": "https://www.usnews.com/news/world/articles/2026-10-17/tunisians-stage-biggest-protest-in-years-against-president-saied"
+          },
+          {
+            "name": "Rio Times: Tunisia Fuel Truck Drivers Keep Strike On (Nov 2026)",
+            "url": "https://www.riotimesonline.com/tunisia-fuel-transport-strike-november-2026"
+          }
+        ],
+        "confidence": "medium"
+      },
       {
         "date": "2026-10-17",
         "intensity": "medium",
@@ -271,8 +343,7 @@
         ],
         "confidence": "medium"
       }
-    ],
-    "lastChecked": "2026-10-19"
+    ]
   },
   {
     "id": "us-anti-ice-no-kings-protests",
@@ -294,6 +365,26 @@
     "trigger": "Mass immigration raids and the federalisation of the National Guard in Los Angeles in June 2025 triggered nationwide anti-ICE protests and the first 'No Kings' day of action on 14 June 2025.",
     "summary": "Since June 2025 the United States has seen recurring nationwide mobilisations against President Trump's immigration crackdown and use of executive power, including 'No Kings' days in June and October 2025 and March 2026 with millions of participants. National Guard deployments to Los Angeles, Washington DC, Memphis, Chicago and Portland drew litigation; the Supreme Court blocked the Chicago deployment on 23 December 2025 and Trump withdrew Guard troops from Chicago, Los Angeles and Portland in January 2026. The most violent phase came during 'Operation Metro Surge' in Minneapolis, where federal agents shot dead two US citizens, Renee Good (7 January 2026) and Alex Pretti (24 January 2026), prompting weeks of protests until the operation ended on 12 February 2026.",
     "history": [
+      {
+        "date": "2026-12-07",
+        "intensity": "low",
+        "status": "After the 17 October 2026 No Kings 'Vote Early' rallies and the 3 November midterms, there have been no new national No Kings mass mobilisations. Anti-ICE protest has continued locally. On 4 December an ICE officer shot and critically wounded José Marcos Izaguirre in San Antonio, and residents rallied there on 5 December. The grassroots De-ICE National Days of Action on 4–5 December drew small, peaceful protests in several states.",
+        "sources": [
+          {
+            "name": "Texas Tribune",
+            "url": "https://www.texastribune.org/2026/12/04/san-antonio-ice-immigration-shooting/"
+          },
+          {
+            "name": "Texas Public Radio",
+            "url": "https://www.tpr.org/border-immigration/2026-12-05/protesters-rally-against-ice-in-san-antonio-following-shooting"
+          },
+          {
+            "name": "New Politics",
+            "url": "https://newpol.org/hundreds-join-de-ice-protests-around-the-country/"
+          }
+        ],
+        "confidence": "medium"
+      },
       {
         "date": "2026-10-17",
         "intensity": "low",
@@ -334,8 +425,7 @@
         ],
         "confidence": "high"
       }
-    ],
-    "lastChecked": "2026-10-19"
+    ]
   },
   {
     "id": "tanzania-post-election-crackdown",
@@ -357,6 +447,26 @@
     "trigger": "Protests broke out on election day, 29 October 2025, after the main opposition party Chadema was barred and its leader Tundu Lissu jailed for treason, with Samia later declared winner with about 98 percent.",
     "summary": "Protests in Dar es Salaam, Mwanza, Arusha and other cities against the exclusionary 29 October 2025 election were met with live fire, an internet shutdown and mass arrests; a government commission of inquiry later counted 518 deaths while the opposition claimed far more. More than 2,000 people were arrested and Samia vowed to crush unrest 'at all cost'. The street phase ended within weeks but the crackdown on opposition continues and accountability remains absent.",
     "history": [
+      {
+        "date": "2026-12-07",
+        "intensity": "latent",
+        "status": "On 6 November 2026 Tanzania's High Court acquitted Chadema leader Tundu Lissu of treason but convicted him of incitement and sentenced him to four years in prison. The first anniversary of the 29 October 2025 killings passed with church services and prayers but no street demonstrations. Exiled opposition activist Twaha Mwaipaya went missing in Kenya in early November, and HRW reported on 3 December that he was still missing. No official has been held accountable for the killings.",
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/11/6/tanzania-court-jails-opposition-leader-for-incitement-lifts-treason-charge"
+          },
+          {
+            "name": "Human Rights Watch",
+            "url": "https://www.hrw.org/news/2026/12/03/a-month-on-tanzanian-opposition-activist-remains-missing"
+          },
+          {
+            "name": "The EastAfrican",
+            "url": "https://www.theeastafrican.co.ke/tea/news/east-africa/no-demos-to-mark-october-29-violence-in-tanzania-5652956"
+          }
+        ],
+        "confidence": "high"
+      },
       {
         "date": "2026-10-16",
         "intensity": "latent",
@@ -393,8 +503,7 @@
         ],
         "confidence": "high"
       }
-    ],
-    "lastChecked": "2026-10-19"
+    ]
   },
   {
     "id": "argentina-austerity-protests",
@@ -453,7 +562,7 @@
         "confidence": "high"
       }
     ],
-    "lastChecked": "2026-10-19"
+    "lastChecked": "2026-12-07"
   },
   {
     "id": "bulgaria-gen-z-protests",
@@ -474,6 +583,26 @@
     "trigger": "A draft 2026 budget raising taxes and social-security contributions, released days before Bulgaria's eurozone entry, sparked mass youth-led protests in late November 2025.",
     "summary": "Youth-led demonstrations against the 2026 budget and entrenched corruption began on 26 November 2025, turned violent in Sofia on 1 December and drew tens of thousands onto the streets, forcing the Zhelyazkov government to withdraw the budget and resign on 11 December 2025. President Rumen Radev then resigned in January 2026 to found a party that won early elections and made him prime minister. Smaller protests have since targeted the Radev government over corruption and its stance toward Russia.",
     "history": [
+      {
+        "date": "2026-12-07",
+        "intensity": "low",
+        "status": "Civic groups kept up peaceful protests against Prime Minister Rumen Radev's Progressive Bulgaria government in November 2026. A national 'We Don't Agree' protest was called for 5 November in Sofia. On 17 November citizens and NGOs rallied on Independence Square under the slogan 'The situation is not rosy – democracy is dialogue', and on 25 November people protested in Sofia in support of Blagomir Kotsev. Interior Ministry and prison staff unions planned a march on 28 November over the 2027 budget. None of these approached the scale of December 2025.",
+        "sources": [
+          {
+            "name": "Eurocom – Civic protest against Progressive Bulgaria government, 17 Nov 2026",
+            "url": "https://eurocom.bg/2026/11/17/polozhenieto-ne-e-rozovo-grazhdanski-protest-sreshtu-upravlenieto-na-progresivna-balgariya"
+          },
+          {
+            "name": "Balkan Insight – After the Protests: Bulgaria as a Cautionary Tale (13 Nov 2026)",
+            "url": "https://balkaninsight.com/2026/11/13/after-the-protests-bulgaria-as-a-cautionary-tale/bi/"
+          },
+          {
+            "name": "Taralej – Sofia protest in support of Blagomir Kotsev, 25 Nov 2026",
+            "url": "https://taralej.bg/obshtestvo/sofiq-izleze-na-protest-v-podkrepa-na-blagomir-kocev"
+          }
+        ],
+        "confidence": "medium"
+      },
       {
         "date": "2026-10-15",
         "intensity": "low",
@@ -506,8 +635,7 @@
         ],
         "confidence": "high"
       }
-    ],
-    "lastChecked": "2026-10-19"
+    ]
   },
   {
     "id": "guinea-bissau-coup-2025",
@@ -529,6 +657,26 @@
     "trigger": "Soldiers seized power on 26 November 2025, a day before results of the 23 November presidential and legislative elections were due, halting the electoral process.",
     "summary": "The army took control of Bissau on 26 November 2025, suspended the vote count and installed army chief General Horta N'Tam as transitional president; President Embaló was removed and later left the country. It was unclear whether the takeover was a genuine coup or a manoeuvre to pre-empt Embaló's electoral defeat. The junta has since set elections for 6 December 2026 and has been purging Embaló loyalists from the security forces.",
     "history": [
+      {
+        "date": "2026-12-07",
+        "intensity": "medium",
+        "status": "On 26 November 2026, the first anniversary of the coup, transitional president Gen. Horta N'Tam (Inta-A) signed a decree moving the presidential and legislative elections from 6 December 2026 to 26 November 2028. This extends military rule by about two years. In late November, ECOWAS said it was deeply concerned about the unilateral extension and called for the timetable to be revised and for dialogue to resume. No lethal unrest was found for 19 October to 7 December.",
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/11/26/guinea-bissau-presidential-election-delayed-by-two-years"
+          },
+          {
+            "name": "RTÉ",
+            "url": "https://www.rte.ie/news/2026/1127/1600846-guinea-bissau/"
+          },
+          {
+            "name": "Gambiaj.com",
+            "url": "https://gambiaj.com/non-classe/ecowas-rejects-guinea-bissaus-decision-to-extend-transition-until-2028/"
+          }
+        ],
+        "confidence": "high"
+      },
       {
         "date": "2026-10-19",
         "intensity": "medium",
@@ -602,6 +750,26 @@
     "trigger": "A hunger strike by activist Sonam Wangchuk for statehood and Sixth Schedule tribal protections culminated in a youth shutdown in Leh on 24 September 2025 that turned violent.",
     "summary": "A years-long campaign for statehood and constitutional safeguards for Ladakh erupted on 24 September 2025 when protesters torched the BJP office in Leh and police opened fire, killing four and injuring dozens. Wangchuk was detained under the National Security Act for six months and talks with Delhi broke down before resuming in October 2025. In 2026 the Centre has offered an elected body and Article 371-style safeguards short of statehood, but rounds of talks through October 2026 have ended without agreement.",
     "history": [
+      {
+        "date": "2026-12-07",
+        "intensity": "low",
+        "status": "In mid-November 2026, the Leh Apex Body and Kargil Democratic Alliance began peaceful sit-ins demanding that the 4 December hill council elections be postponed. Police used prohibitory orders to remove Sonam Wangchuk from a Leh protest site, and he said he had been placed under house arrest. On about 15 November, the two groups rejected the Home Ministry's offer of talks on 5-10 December. On 2 December 2026, the Leh Apex Body put its protests on hold and asked to be invited to talks. Officials say the dialogue will resume after 15 December, with newly elected council members taking part.",
+        "sources": [
+          {
+            "name": "Kashmir Observer – LAB puts protests on hold, seeks invitation for dialogue (2 Dec 2026)",
+            "url": "https://kashmirobserver.net/2026/12/02/ladakh-lab-puts-protests-on-hold-seeks-invitation-for-dialogue/"
+          },
+          {
+            "name": "Daily Excelsior – MHA offers talks on Ladakh issues between Dec 5-10",
+            "url": "https://www.dailyexcelsior.com/mha-offers-talks-on-ladakh-issues-between-dec-5-10/"
+          },
+          {
+            "name": "The Week – Sonam Wangchuk under house arrest? Why is Ladakh protesting (14 Nov 2026)",
+            "url": "https://www.theweek.in/news/india/2026/11/14/sonam-wangchuk-under-house-arrest-why-is-ladakh-protesting-in-the-freezing-cold.html"
+          }
+        ],
+        "confidence": "medium"
+      },
       {
         "date": "2026-10-19",
         "intensity": "low",
@@ -682,6 +850,22 @@
     "summary": "Weeks of student-led protests against job quotas turned into a mass uprising that killed several hundred people and forced Prime Minister Sheikh Hasina to flee to India on 5 August 2024. A Muhammad Yunus-led interim government banned the Awami League, tried Hasina in absentia and organised the first post-uprising election in February 2026, which the BNP won in a landslide. Political violence between rival parties and sporadic mob unrest, including the December 2025 riots after the killing of activist Osman Hadi, persisted through the transition.",
     "history": [
       {
+        "date": "2026-12-07",
+        "intensity": "medium",
+        "status": "A new wave of political violence began around 8 November 2026. Supporters of the banned Awami League clashed with the ruling BNP, Jamaat-e-Islami and the NCP, and there were arson attacks on homes, including about 40 houses in Narail on 20 November. Rights group Ain o Salish Kendra counted at least 17 deaths in 55 incidents in November. The Awami League called a 'lockdown' for 19 November and says Sheikh Hasina will return from India on 16 December to surrender to a court.",
+        "sources": [
+          {
+            "name": "Wikipedia – 2026 Bangladesh political violence",
+            "url": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence"
+          },
+          {
+            "name": "Prothom Alo – Awami League seeks attention by announcing Sheikh Hasina's return (15 Nov 2026)",
+            "url": "https://en.prothomalo.com/bangladesh/politics/vmy5h623dv"
+          }
+        ],
+        "confidence": "medium"
+      },
+      {
         "date": "2026-10-14",
         "intensity": "low",
         "status": "As of 14 October 2026 the transition set off by the uprising is largely complete: the BNP won about 209 of 300 seats in the 12 February 2026 election and Tarique Rahman was sworn in as prime minister on 17 February, replacing the Yunus interim government. The Awami League remains banned and excluded from politics and Hasina was sentenced to death in absentia in November 2025. A UK fact-finding report published 14 October 2026 found political violence continuing but mostly localised; the Awami League cites a rights-group tally of 56 deaths and over 5,000 injuries in political violence from January to June 2026.",
@@ -717,8 +901,7 @@
         ],
         "confidence": "high"
       }
-    ],
-    "lastChecked": "2026-10-19"
+    ]
   },
   {
     "id": "bolivia-blockades-2026",
@@ -740,6 +923,26 @@
     "trigger": "President Rodrigo Paz's December 2025 decree scrapping fuel subsidies and raising diesel prices set off road blockades by unions and Morales-aligned peasant groups.",
     "summary": "Weeks of blockades over fuel-subsidy cuts in December 2025 to January 2026 ended with a government deal, but a second, larger wave erupted on 1 May 2026, sparked by a land-collateral law (Law 1720) and the wider economic crisis. Blockades lasted about 53 days, choked food, fuel and medicine supplies and left at least 24 people dead by 9 July 2026 according to the ombudsman; Paz declared a state of emergency on 20 June 2026 allowing the military to clear roads, and a deal with the COB ended the blockades on 23 June. A state of exception banning blockades has since been extended to 17 December 2026, while Morales-aligned groups plan renewed mobilisation.",
     "history": [
+      {
+        "date": "2026-12-07",
+        "intensity": "medium",
+        "status": "In late November 2026 a decree linking diesel to international prices raised it from 17.95 to 20.57 bolivianos a litre. Transport unions began an indefinite national strike with roadblocks on 30 November, after a COB march on 27 November. The government deployed the army nationwide, and police cleared some blockades and detained 21 drivers. On about 3 December the government shortened the price-calculation period and called talks in Santa Cruz. The state of exception ends on 17 December.",
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/11/30/bolivia-deploys-army-nationwide-amid-strike-over-diesel-price-hike"
+          },
+          {
+            "name": "France 24",
+            "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261202-bolivia-vive-nuevo-foco-de-protestas-por-el-di%C3%A9sel-los-transportistas-abren-una-huelga-indefinida"
+          },
+          {
+            "name": "Infobae",
+            "url": "https://www.infobae.com/movant/2026/12/03/paro-de-transportistas-por-el-diesel-en-bolivia-complica-la-logistica-en-las-rutas-del-pais/"
+          }
+        ],
+        "confidence": "medium"
+      },
       {
         "date": "2026-10-19",
         "intensity": "medium",
@@ -822,6 +1025,26 @@
     "summary": "Mozambique's worst post-election unrest since independence ran from October 2024 to March 2025, with marches, barricades and looting across Maputo and provincial cities met by live fire; monitoring groups counted more than 300 people shot dead and thousands arrested. Street protests subsided after Mondlane and Chapo met in March 2025, but no one has been prosecuted for the killings. The state has instead moved to try Mondlane himself over the protests.",
     "history": [
       {
+        "date": "2026-12-07",
+        "intensity": "latent",
+        "status": "Mondlane's Supreme Court trial on five charges, including incitement to terrorism, opened in Maputo on 17 November 2026. Police were heavily deployed and the court banned live broadcasts. He denies all charges and calls the case political. Prosecution witnesses testified from 27 November, including Podemos leader Albino Forquilha on 1 December. As of 7 December the trial continues, and no mass street protests have been reported, though police have kept supporters away from the court.",
+        "sources": [
+          {
+            "name": "BusinessDay (Reuters): Mozambique opposition leader goes on trial over post-election unrest",
+            "url": "https://www.businessday.co.za/world/africa/2026-11-17-mozambique-opposition-leader-goes-on-trial-over-post-election-unrest/"
+          },
+          {
+            "name": "Zitamar News: Supreme Court admits lapses in access to Mondlane trial as tensions mount",
+            "url": "https://www.zitamar.com/supreme-court-admits-lapses-in-access-to-mondlane-trial-as-tensions-mount/"
+          },
+          {
+            "name": "Club of Mozambique: Anamola alleges persecution of members and supporters during Mondlane trial",
+            "url": "https://clubofmozambique.com/news/mozambique-anamola-alleges-persecution-of-members-and-supporters-during-venancio-mondlane-trial/"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
         "date": "2026-10-14",
         "intensity": "latent",
         "status": "As of 14 October 2026 the streets are quiet but the conflict has moved into the courts: the Council of State lifted Mondlane's immunity on 10 June 2026 and the Supreme Court notified him on 25 August that he will stand trial on five charges including incitement to terrorism and collective disobedience, with hearings scheduled to open on 17 November 2026. On 12 October the court rejected his appeal to have the trial broadcast live. Mondlane, who is not detained, denies the charges and says his movement's members continue to be killed.",
@@ -849,8 +1072,7 @@
         ],
         "confidence": "medium"
       }
-    ],
-    "lastChecked": "2026-10-19"
+    ]
   },
   {
     "id": "pakistan-pti-crackdown",
@@ -872,6 +1094,26 @@
     "trigger": "Imran Khan's 'final call' for a march on Islamabad in November 2024 to demand his release and overturn the disputed February 2024 election result set off a cycle of marches, lethal crackdowns and mass arrests.",
     "summary": "Since Khan's jailing in August 2023 his party has repeatedly marched on Islamabad, most violently in November 2024, when security forces cleared D-Chowk with live fire and PTI claimed multiple deaths. In autumn 2026 PTI relaunched a long march from Khyber Pakhtunkhwa, the government detained Khan's three sisters and hundreds of workers, and on 11 October 2026 Islamabad imposed emergency and governor's rule in KP, suspending the PTI provincial government and detaining Chief Minister Sohail Afridi. Violent protests followed across the province.",
     "history": [
+      {
+        "date": "2026-12-07",
+        "intensity": "low",
+        "status": "On 12 November 2026 Punjab released Imran Khan's sisters Uzma Khan and Noreen Niazi from Kot Lakhpat jail, but Aleema Khan remained detained. Governor's rule in Khyber Pakhtunkhwa is still in force. PTI has filed a review petition in the Federal Constitutional Court against the court's 5 November order on the emergency. On 5 December PTI condemned the continued detention of suspended Chief Minister Sohail Afridi, Speaker Babar Saleem Swati and other leaders. No new deadly protests were found after mid-October.",
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/11/12/pakistan-releases-two-sisters-of-ex-pm-imran-khan-from-jail"
+          },
+          {
+            "name": "Aaj English TV",
+            "url": "https://english.aaj.tv/news/330480448/pti-challenges-governors-rule-emergency-in-kp-before-fcc"
+          },
+          {
+            "name": "The Nation",
+            "url": "https://www.nation.com.pk/05-Dec-2026/pti-expresses-concern-increase-terrorist-attacks-kp-amid-governor-s-rule"
+          }
+        ],
+        "confidence": "medium"
+      },
       {
         "date": "2026-10-14",
         "intensity": "medium",
@@ -912,8 +1154,7 @@
         ],
         "confidence": "medium"
       }
-    ],
-    "lastChecked": "2026-10-19"
+    ]
   },
   {
     "id": "venezuela-post-election-unrest",
@@ -935,6 +1176,26 @@
     "trigger": "The electoral authority's declaration of Nicolás Maduro as winner of the 28 July 2024 presidential election, contradicted by opposition tally sheets, sparked nationwide protests and a violent crackdown.",
     "summary": "Protests against Maduro's disputed July 2024 re-election were met with lethal force: a UN fact-finding mission counted 25 protesters killed and at least 2,400 arrested, and HRW documented killings by security forces and colectivos. After US forces seized Maduro on 3 January 2026, acting President Delcy Rodríguez passed an amnesty that freed hundreds of political prisoners, but street protest has shifted to workers, teachers and pensioners demanding wage increases, with police repeatedly blocking marches on the Miraflores palace in April and October 2026. The US military operation itself is tracked separately.",
     "history": [
+      {
+        "date": "2026-12-07",
+        "intensity": "low",
+        "status": "Wage protests in Venezuela grew in November 2026. On 16 November, health, education and university unions held a 12-hour national strike, the first faced by Delcy Rodríguez's interim government, and the OVCS monitoring group recorded 54 protests in 22 states. On 24 November, Bolivarian National Police blocked a workers' and pensioners' march on Miraflores, with minor scuffles. Smaller marches, including one to the National Assembly in early December, continued over year-end bonuses and wages. No deaths were reported.",
+        "sources": [
+          {
+            "name": "El Diario – OVCS documentó 54 protestas en 22 estados durante el paro nacional",
+            "url": "https://eldiario.com/2026/11/16/protestas-venezuela-noviembre/"
+          },
+          {
+            "name": "ALnavío – PNB bloquea marcha de trabajadores hacia Miraflores",
+            "url": "https://alnavio.es/pnb-bloquea-marcha-de-trabajadores-hacia-miraflores-mientras-no-tengamos-aguinaldo-no-habra-vacaciones-no-habra-navidad-videos/"
+          },
+          {
+            "name": "TalCual – Trabajadores marchan a la AN y reclaman pagos",
+            "url": "https://talcualdigital.com/noticias/trabajadores-marchan-a-la-an-y-reclaman-pagos-no-somos-responsables-de-la-inflacion/"
+          }
+        ],
+        "confidence": "medium"
+      },
       {
         "date": "2026-10-13",
         "intensity": "low",
@@ -975,8 +1236,7 @@
         ],
         "confidence": "high"
       }
-    ],
-    "lastChecked": "2026-10-19"
+    ]
   },
   {
     "id": "turkey-imamoglu-protests",
@@ -997,6 +1257,26 @@
     "trigger": "Istanbul Mayor Ekrem İmamoğlu, Erdoğan's main rival, was detained on 19 March 2025 on corruption and terrorism charges days before the CHP named him presidential candidate.",
     "summary": "İmamoğlu's detention on 19 March 2025 triggered Turkey's largest protests in over a decade, with nightly rallies outside Istanbul City Hall and in dozens of cities; police used tear gas and water cannon and detained more than 1,100 people in the first week. The CHP ended the daily demonstrations with a mass rally but has held periodic rallies since. İmamoğlu remains jailed and his corruption trial, opened in March 2026, is ongoing while courts have acquitted most prosecuted protesters.",
     "history": [
+      {
+        "date": "2026-12-07",
+        "intensity": "low",
+        "status": "On 13 November 2026 the court in the Istanbul municipality corruption trial freed eight key defendants, including Imamoglu's lawyer Mehmet Pehlivan, but kept Imamoglu in custody. On 18 November another court gave him and eight others prison terms of more than two years each, plus political bans, over the CHP's 2023 congress vote. On 26 November the Constitutional Court found no rights violation in his pretrial detention. No large street protests were reported.",
+        "sources": [
+          {
+            "name": "Reuters via US News",
+            "url": "https://www.usnews.com/news/world/articles/2026-11-18/turkish-court-hands-new-sentence-and-political-ban-to-jailed-istanbul-mayor-media-says"
+          },
+          {
+            "name": "Turkish Minute",
+            "url": "https://turkishminute.com/2026/11/26/turkeys-top-court-finds-no-rights-violation-in-imamoglus-pretrial-detention/"
+          },
+          {
+            "name": "Balkan Insight",
+            "url": "https://balkaninsight.com/2026/11/13/eight-key-defendants-in-istanbul-municipality-mass-trial-freed-from-custody/bi/"
+          }
+        ],
+        "confidence": "medium"
+      },
       {
         "date": "2026-10-19",
         "intensity": "low",
@@ -1104,7 +1384,7 @@
         "confidence": "high"
       }
     ],
-    "lastChecked": "2026-10-19"
+    "lastChecked": "2026-12-07"
   },
   {
     "id": "cuba-blackout-protests",
@@ -1125,6 +1405,26 @@
     "trigger": "Days-long power cuts and food shortages in Santiago de Cuba and other cities set off street protests in March 2024, which have recurred with every collapse of the national grid.",
     "summary": "Cuba's economic crisis has produced the most sustained street protest since July 2021, with cacerolazos and night-time demonstrations erupting after repeated nationwide blackouts. In 2026 the loss of Venezuelan oil after Maduro's removal and a US fuel blockade caused full grid collapses in March, July and August (at least seven by August), leaving some Havana districts without power for over 19 hours a day. Protests in Havana, Mayabeque, Guantánamo, Santiago and elsewhere have been met with arrests, and monitoring groups recorded record numbers of protest incidents in mid-2026.",
     "history": [
+      {
+        "date": "2026-12-07",
+        "intensity": "medium",
+        "status": "A total grid collapse on 4 November 2026 hit eastern provinces hardest, following late-October days when the generation shortfall was above 2,000 MW. By mid-November, outages had cut power to about 66% of the country. On the night of 13 November, residents of Calabazar (Boyeros, Havana) blocked streets with stones and burning bins after more than 30 hours without power. The Cuban Conflict Observatory reported that blackouts and insecurity dominated complaints in October and recorded at least 387 acts of repression that month.",
+        "sources": [
+          {
+            "name": "Infobae – Calabazar residents protest blackouts (14 Nov 2026)",
+            "url": "https://www.infobae.com/cuba/2026/11/14/queremos-luz-residentes-de-calabazar-protestan-por-los-apagones-en-medio-de-la-crisis-energetica-cubana/"
+          },
+          {
+            "name": "Infobae – Six total grid collapses in 2026 (14 Nov 2026)",
+            "url": "https://www.infobae.com/cuba/2026/11/14/seis-colapsos-electricos-totales-escasez-de-combustible-y-una-advertencia-concreta-para-quienes-planean-visitar-cuba-en-2026/"
+          },
+          {
+            "name": "Infobae – At least 387 repressive actions in October (6 Nov 2026)",
+            "url": "https://www.infobae.com/cuba/2026/11/06/cuba-registro-al-menos-387-acciones-represivas-en-octubre-segun-informe/"
+          }
+        ],
+        "confidence": "medium"
+      },
       {
         "date": "2026-10-19",
         "intensity": "medium",
@@ -1244,7 +1544,7 @@
         "confidence": "high"
       }
     ],
-    "lastChecked": "2026-10-19"
+    "lastChecked": "2026-12-07"
   },
   {
     "id": "nepal-gen-z-protests",
@@ -1323,7 +1623,8 @@
         ],
         "confidence": "high"
       }
-    ]
+    ],
+    "lastChecked": "2026-12-07"
   },
   {
     "id": "morocco-genz212-protests",
@@ -1397,7 +1698,8 @@
         ],
         "confidence": "high"
       }
-    ]
+    ],
+    "lastChecked": "2026-12-07"
   },
   {
     "id": "philippines-flood-control-protests",
@@ -1419,6 +1721,22 @@
     "trigger": "Revelations that up to 118.5 billion pesos was lost to ghost and substandard flood-control projects, aired by President Marcos in his July 2025 State of the Nation address after deadly floods, brought tens of thousands onto Manila's streets on 21 September 2025.",
     "summary": "The 'Trillion Peso March' of 21 September 2025 drew tens of thousands to Luneta and EDSA, with clashes and dozens of arrests near the presidential palace, followed by a tens-of-thousands-strong church-led rally in November 2025. Marcos created an Independent Commission for Infrastructure that filed plunder and graft complaints against 37 people including former House Speaker Martin Romualdez, and Senator Jinggoy Estrada was arrested on plunder charges in June 2026. Anniversary rallies in September 2026 kept the movement alive but were peaceful and smaller.",
     "history": [
+      {
+        "date": "2026-12-07",
+        "intensity": "low",
+        "status": "Since the 21 September 2026 anniversary marches, which were peaceful, the search found no reports of violent unrest. On 30 November 2026, church groups led by Bishop Colin Bagaforo called for nationwide anti-corruption protests from 1 to 9 December. These are to end in a rally on 9 December, starting with Mass at the EDSA Shrine and a march to the People Power Monument. Accountability efforts continue: on 7 September 2026 the Sandiganbayan anti-graft court ordered the arrest of former Speaker Martin Romualdez and Zaldy Co on plunder charges.",
+        "sources": [
+          {
+            "name": "Daily Tribune – Church groups call for nationwide anti-corruption protests (30 Nov 2026)",
+            "url": "https://tribune.net.ph/2026/11/30/church-groups-call-for-nationwide-anti-corruption-protests"
+          },
+          {
+            "name": "Manila Times – Sandiganbayan orders arrest of Romualdez for plunder (7 Sep 2026)",
+            "url": "https://www.manilatimes.net/2026/09/07/news/sandiganbayan-orders-arrest-of-romualdez-for-plunder/2419795"
+          }
+        ],
+        "confidence": "medium"
+      },
       {
         "date": "2026-09-21",
         "intensity": "low",
@@ -1455,8 +1773,7 @@
         ],
         "confidence": "high"
       }
-    ],
-    "lastChecked": "2026-10-19"
+    ]
   },
   {
     "id": "armenia-opposition-church-crackdown",
@@ -1477,6 +1794,18 @@
     "trigger": "In June 2025 Pashinyan launched a campaign to remove Catholicos Karekin II and authorities arrested Archbishop Bagrat Galstanyan, other clergy and billionaire Samvel Karapetyan on charges of plotting a coup.",
     "summary": "Since mid-2025 the Pashinyan government has prosecuted Armenian Apostolic Church leaders and the opposition around tycoon Samvel Karapetyan, alleging coup plots and vote-buying, in a bitter feud that dominated the June 2026 parliamentary election. Civil Contract won the 7 June 2026 vote with 49.7 percent, while Karapetyan's Strong Armenia became the largest opposition force with 29 of 105 seats. Opposition figures were arrested before and after the vote, which the OSCE said offered a genuine choice but was marred by criminal cases against candidates.",
     "history": [
+      {
+        "date": "2026-12-07",
+        "intensity": "low",
+        "status": "In early November 2026 Samvel Karapetyan, leader of the opposition Strong Armenia, was moved from house arrest to pretrial detention as part of a broad criminal investigation into alleged large-scale fraud. On 29 November 2026 Prime Minister Pashinyan called him a looter on public television. On 30 November Karapetyan sued Pashinyan for defamation. The dispute with the opposition and the church is still being fought mainly in the courts, not through mass protests.",
+        "sources": [
+          {
+            "name": "Hetq – Detained Businessman Samvel Karapetyan Sues Armenian PM Nikol Pashinyan for Defamation",
+            "url": "https://hetq.am/en/article/185842"
+          }
+        ],
+        "confidence": "medium"
+      },
       {
         "date": "2026-09-15",
         "intensity": "low",
@@ -1513,8 +1842,7 @@
         ],
         "confidence": "medium"
       }
-    ],
-    "lastChecked": "2026-10-19"
+    ]
   },
   {
     "id": "indonesia-2025-protests",
@@ -1535,6 +1863,18 @@
     "trigger": "Revelations that all 580 lawmakers received a 50 million rupiah monthly housing allowance sparked protests outside parliament on 25 August 2025, which exploded after a police armoured vehicle ran over a motorcycle-taxi driver on 28 August.",
     "summary": "Protests over lawmakers' perks turned into nationwide riots in late August 2025 in which crowds torched regional parliaments and looted ministers' homes; the human rights commission counted 10 dead. President Prabowo revoked the perks but branded some protesters as treasonous and deployed troops. Student-led protests over the cost of living, fuel prices, corruption and the military's expanding role have recurred through 2026, including a June wave and confrontational anniversary rallies in August 2026.",
     "history": [
+      {
+        "date": "2026-12-07",
+        "intensity": "medium",
+        "status": "On 20 October 2026, the second anniversary of President Prabowo Subianto's inauguration, hundreds of students protested in Jakarta and other major cities against living costs, forest fires and limits on civil liberties. The protests were smaller than in August 2026. This follows union and ride-hailing driver rallies at parliament on 6 October 2026 against the draft Manpower bill. Searches found no confirmed larger or lethal unrest between late October and 7 December 2026.",
+        "sources": [
+          {
+            "name": "The Statesman",
+            "url": "https://www.thestatesman.com/world/indonesia-protests-spread-to-major-cities-as-students-challenge-president-prabowos-policies-1503653233.html"
+          }
+        ],
+        "confidence": "low"
+      },
       {
         "date": "2026-10-19",
         "intensity": "medium",
@@ -1617,6 +1957,26 @@
     "trigger": "A September 2025 pension-reform law forcing young workers into the pension system sparked youth marches in Lima that widened into anger over crime, corruption and police repression.",
     "summary": "Youth-led 'Generation Z' protests began in Lima on 20 September 2025 and fed into Congress's removal of President Dina Boluarte on 10 October 2025. Protests continued against her successor José Jerí (one dead, about 100 injured on 15 October; a state of emergency in Lima), and Jerí was himself censured by Congress in February 2026 and replaced by José María Balcázar. After a disputed April first round, Keiko Fujimori won the June 2026 runoff by under 50,000 votes and took office on 28 July 2026 amid protests by relatives of those killed in earlier unrest.",
     "history": [
+      {
+        "date": "2026-12-07",
+        "intensity": "low",
+        "status": "On Saturday 24 October 2026, Generation Z collectives held a march in Lima against the Fujimori government, extortion and impunity. teleSUR and El Búho estimated turnout at about 1,000, reported smaller marches in Arequipa, Cusco, Trujillo and other cities, and said the protests were largely peaceful. In November, transport unions marched on 10 November against extortion and killings of drivers, and around 23 November cargo haulers held a 72-hour national strike that blocked major highways. No deaths have been reported.",
+        "sources": [
+          {
+            "name": "teleSUR English – Peru Protests: 1,000 March in Lima Against Fujimori Government",
+            "url": "https://www.telesurenglish.net/peru-protests/"
+          },
+          {
+            "name": "El Búho – Marcha de la Generación Z: jóvenes también marcharon en varias regiones",
+            "url": "https://elbuho.pe/2026/10/marcha-de-la-generacion-z-jovenes-y-ciudadanos-tambien-marcharon-en-varias-regiones-del-pais/"
+          },
+          {
+            "name": "WSWS – Perú: huelga de transportistas de carga de 72 horas bloquea las principales carreteras",
+            "url": "https://www.wsws.org/es/articles/2026/11/23/rauu-n23.html"
+          }
+        ],
+        "confidence": "medium"
+      },
       {
         "date": "2026-10-19",
         "intensity": "low",
@@ -1736,7 +2096,7 @@
         "confidence": "high"
       }
     ],
-    "lastChecked": "2026-10-19"
+    "lastChecked": "2026-12-07"
   },
   {
     "id": "new-caledonia-unrest",
@@ -1795,7 +2155,7 @@
         "confidence": "high"
       }
     ],
-    "lastChecked": "2026-10-19"
+    "lastChecked": "2026-12-07"
   },
   {
     "id": "cameroon-post-election-unrest",
@@ -1816,6 +2176,26 @@
     "trigger": "Tchiroma declared himself winner of the 12 October 2025 presidential election before the Constitutional Council proclaimed 92-year-old Biya re-elected with 53.7 percent, sparking protests in Douala, Garoua and other cities.",
     "summary": "Protests and 'ghost town' shutdowns erupted across Cameroon after the disputed October 2025 election handed Paul Biya an eighth term; security forces fired on crowds, with the UN citing 48 deaths and civil society reporting around 2,000 arrests, and opposition figure Anicet Ekane died in custody. Tchiroma fled via Nigeria to The Gambia and the protests were crushed by December 2025. He has since pursued universal-jurisdiction complaints abroad while Cameroonian authorities threaten to prosecute him.",
     "history": [
+      {
+        "date": "2026-12-07",
+        "intensity": "latent",
+        "status": "In October 2026 the government suspended Tchiroma's party, the FSNC, for three months, and he rejected the decision. On 10 November Biya set February 2027 as the date for the twice-delayed legislative and local elections, and on 13 November Tchiroma, still in exile in The Gambia, called on the opposition to boycott them. On 28 November he said he was preparing his return without giving a date, raising tension in Garoua, where police reportedly arrested about 180 people in early December. No mass protests were reported.",
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/11/10/cameroon-sets-date-for-twice-delayed-legislative-and-local-elections"
+          },
+          {
+            "name": "Crisis Group CrisisWatch October 2026",
+            "url": "https://www.crisisgroup.org/sites/default/files/crisiswatch/crisiswatch-october-2026-africa.pdf"
+          },
+          {
+            "name": "Camer.be",
+            "url": "https://www.camer.be/index.php/actualites/presidentielle-2025/cameroun-tchiroma-un-communique-de-banjul-met-garoua-sous-tension"
+          }
+        ],
+        "confidence": "medium"
+      },
       {
         "date": "2026-06-17",
         "intensity": "latent",
@@ -1848,8 +2228,7 @@
         ],
         "confidence": "high"
       }
-    ],
-    "lastChecked": "2026-10-19"
+    ]
   },
   {
     "id": "ecuador-indigenous-strike-2025",
@@ -1871,6 +2250,26 @@
     "trigger": "President Noboa's September 2025 decree abolishing the diesel subsidy prompted CONAIE to declare an indefinite national strike on 22 September 2025.",
     "summary": "CONAIE's indefinite national strike against the removal of the diesel subsidy, mining and oil policy and cuts to health and education began on 22 September 2025, centred on the northern highlands (Imbabura, Pichincha). The government froze CONAIE's bank accounts, deployed the military and declared states of exception; three people were killed and dozens injured. CONAIE ended the strike on 22 October 2025 without concessions, and Noboa's constitutional referendum was then rejected by voters on 16 November 2025.",
     "history": [
+      {
+        "date": "2026-12-07",
+        "intensity": "low",
+        "status": "No new indefinite national strike has been reported since CONAIE ended its strike on 22 October 2025. In April–May 2026 CONAIE dropped a push to recall President Noboa and called a national march for 1 May 2026 against fuel price rises, and fact-checkers said it was a march, not a strike. On 8 October 2026 unions, Indigenous groups and civil society groups demonstrated against the government, and further protests in November 2026 demanded Noboa's resignation after electoral authorities rejected a recall bid.",
+        "sources": [
+          {
+            "name": "ACLED – Are Ecuador's protests a warning sign for President Noboa?",
+            "url": "https://acleddata.com/expert-comment/are-ecuadors-protests-warning-sign-president-noboa"
+          },
+          {
+            "name": "Teleamazonas – Conaie no impulsará revocatoria de Daniel Noboa en 2026",
+            "url": "https://www.teleamazonas.com/actualidad/noticias/politica/conaie-marchas-ecuador-2026/"
+          },
+          {
+            "name": "Latin Times – Ecuador protests: kidney patients, students and unions call for Noboa to go",
+            "url": "https://www.latintimes.com/ecuador-protests-demand-noboa-resignation-601070"
+          }
+        ],
+        "confidence": "medium"
+      },
       {
         "date": "2025-11-16",
         "intensity": "latent",
@@ -1907,8 +2306,7 @@
         ],
         "confidence": "medium"
       }
-    ],
-    "lastChecked": "2026-10-19"
+    ]
   },
   {
     "id": "france-student-cost-of-living-riots",
@@ -1930,6 +2328,26 @@
     "trigger": "High-school students in Créteil, outside Paris, began blockading their lycée in mid-September 2026 over overcrowded classrooms, run-down buildings and teacher shortages, and the blockades spread nationwide within weeks.",
     "summary": "What began as lycée blockades in mid-September 2026 over school conditions grew into a nationwide movement joined by teachers, the CGT union, nurses, farmers and remnants of the 2018 yellow vests, with anger widening to the cost of living and fuel prices. Early October brought clashes, arrests and school closures in Paris, Lyon, Strasbourg and Rennes. On 17 October 2026 the largest day of action drew 550,000 people by the government's count and ended in rioting in Paris, Marseille, Lyon, Limoges and Bordeaux with nearly 1,800 arrests, while the Lecornu government tries to pass a deficit-cutting budget ahead of the 2027 presidential election.",
     "history": [
+      {
+        "date": "2026-12-07",
+        "intensity": "medium",
+        "status": "The movement stayed nationwide through November. A general strike on 5 November drew about 575,000 people, and on 9 November Lecornu offered a 1.6% minimum-wage rise and a Parcoursup overhaul, which unions and student groups rejected as too little. Turnout then fell from 146,000 on 17 November to 48,000 on 1 December (Interior Ministry figures), when marches were largely peaceful. Students and unions have called new protests for 17 and 19 December.",
+        "sources": [
+          {
+            "name": "Reuters via US News: Turnout Falls at Largely Peaceful Public-Sector Marches Across France (1 Dec 2026)",
+            "url": "https://www.usnews.com/news/world/articles/2026-12-01/turnout-falls-at-largely-peaceful-public-sector-marches-across-france"
+          },
+          {
+            "name": "Euronews: Workers and students vow to keep up pressure despite lower protest turnout (2 Dec 2026)",
+            "url": "https://www.euronews.com/2026/12/02/france-workers-and-students-vow-to-keep-up-pressure-despite-lower-protest-turnout"
+          },
+          {
+            "name": "Euronews: Fresh public sector strike in France under way over pay (17 Nov 2026)",
+            "url": "https://www.euronews.com/2026/11/17/fresh-public-sector-strike-in-france-under-way-over-pay-as-government-struggles-to-pass-bu"
+          }
+        ],
+        "confidence": "medium"
+      },
       {
         "date": "2026-10-20",
         "intensity": "high",
@@ -1977,6 +2395,26 @@
     "summary": "Riots broke out in Tirana on 13 October 2026 when student protests over the cost of education and poor job prospects merged with the months-old Flamingo movement opposing alleged government corruption and a luxury resort project on the southern coast linked to Jared Kushner. Over six consecutive days protesters attacked ministries, the prime minister's office, banks and police with fireworks and barricades, and police answered with tear gas, water cannon and rubber bullets. Prime Minister Edi Rama, in power since 2013, refuses to resign and blames a foreign hand, while the EU delegation has urged a proportionate response as Albania pursues membership by 2030.",
     "history": [
       {
+        "date": "2026-12-07",
+        "intensity": "medium",
+        "status": "Student-led protests in Tirana kept going after mid-October, with further demonstrations on 18 and 22 October 2026. On 28 November 2026, Albania's Independence Day, a protest by thousands demanding PM Edi Rama's resignation turned violent, Reuters reported. Clashes continued on 29 November, with protesters throwing stones and firecrackers and police detaining people. Rama remains in office.",
+        "sources": [
+          {
+            "name": "Reuters via US News: Student-Led Protest Against Government Turns Violent in Albania (28 Nov 2026)",
+            "url": "https://www.usnews.com/news/world/articles/2026-11-28/student-led-protest-in-albania-turns-violent"
+          },
+          {
+            "name": "Reuters via US News: Violence Erupts in Albania on Second Day of Anti-Government Protests (29 Nov 2026)",
+            "url": "https://www.usnews.com/news/world/articles/2026-11-29/violence-erupts-in-albania-on-second-day-of-anti-government-protests"
+          },
+          {
+            "name": "European Western Balkans: Fierce riots erupted in Tirana as thousands took to the streets",
+            "url": "https://europeanwesternbalkans.com/2026/11/30/fierce-riots-erupted-in-tirana-as-thousands-took-to-the-streets/"
+          }
+        ],
+        "confidence": "medium"
+      },
+      {
         "date": "2026-10-20",
         "intensity": "medium",
         "status": "By 18 October 2026 Tirana had seen six consecutive days of rioting. On 14 October riots lasting more than eight hours damaged at least four ministries, banks and shops, with 35 people detained and 29 injured according to AP, and protests spread to universities in Elbasan and Shkodër. The Health Ministry counted 272 people injured since 13 October, 169 of them police officers. Police are using rubber bullets, water cannon and tear gas; Prime Minister Edi Rama rules out resigning and blames foreign interference, while President Begaj and the EU delegation have appealed for calm.",
@@ -1996,6 +2434,86 @@
           {
             "name": "NBC News: Albania's leader defies calls to resign as student protesters rampage in capital",
             "url": "https://www.nbcnews.com/world/europe/riots-erupt-albanias-capital-students-join-anti-government-movement-rcna603644"
+          }
+        ],
+        "confidence": "medium"
+      }
+    ]
+  },
+  {
+    "id": "indonesia-papua-riots",
+    "name": "Indonesia Papua riots",
+    "kind": "riots",
+    "since": "2026-12",
+    "location": [
+      138.5,
+      -4
+    ],
+    "countries": [
+      "IDN"
+    ],
+    "parties": [
+      "Papuan rioters and pro-independence supporters",
+      "Non-native Papuan settler communities",
+      "Indonesian National Police",
+      "Government of Indonesia"
+    ],
+    "trigger": "Clashes linked to Papuan independence demands broke out on 2 December 2026 and became riots in which rioters targeted non-native Papuans.",
+    "summary": "Indonesia's easternmost Papua region has a long-running independence movement and a history of tension between Indigenous Papuans and migrants from other parts of Indonesia. The riots that began on 2 December 2026 turned into communal violence against non-native residents. They are separate from the anti-government protests in Jakarta and other Indonesian cities that the map already tracks.",
+    "history": [
+      {
+        "date": "2026-12-07",
+        "intensity": "high",
+        "status": "Police said the riots ran from 2 December until late on 3 December 2026. On 4 December, the national police spokesperson said at least 62 people had been killed. Thousands of people were displaced, and rights groups urged the authorities to calm the situation. The sources found do not show whether violence has continued since then.",
+        "sources": [
+          {
+            "name": "Reuters via US News: At Least 62 Killed in Indonesia's Papua Riots, Police Says",
+            "url": "https://www.usnews.com/news/world/articles/2026-12-04/at-least-62-killed-in-indonesias-papua-riots-police-says"
+          },
+          {
+            "name": "France 24: Dozens killed and thousands displaced as riots sweep Indonesia's Papua region",
+            "url": "https://www.france24.com/en/asia-pacific/20261204-dozens-killed-and-thousands-displaced-as-riots-sweep-indonesia-s-papua-region"
+          },
+          {
+            "name": "Inquirer: Riots over Papua independence kill 62 in Indonesia",
+            "url": "https://globalnation.inquirer.net/351334/riots-over-papua-independence-kill-62-in-indonesia"
+          }
+        ],
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mexico-protests-against-electoral-rules",
+    "name": "Mexico protests against electoral rules",
+    "kind": "protests",
+    "since": "2026-12",
+    "location": [
+      -99.1332,
+      19.4326
+    ],
+    "countries": [
+      "MEX"
+    ],
+    "parties": [
+      "Opposition-aligned protesters",
+      "Morena-led government of Mexico"
+    ],
+    "trigger": "Opposition to electoral rules that protesters say favour the ruling Morena party led to coordinated nationwide marches on 6 December 2026.",
+    "summary": "Critics of Mexico's governing Morena party say changes to the electoral rules tilt the playing field in its favour. On 6 December 2026, opponents held a show of force in the capital and many other cities. So far the reported mobilisation has been large but peaceful.",
+    "history": [
+      {
+        "date": "2026-12-07",
+        "intensity": "low",
+        "status": "On Sunday 6 December 2026, according to Reuters, thousands of people marched in Mexico City and dozens of other cities nationwide against the electoral rules. The sources found report no major violence or casualties. The sources found give no follow-up dates, and it is not yet clear whether this will become a sustained wave.",
+        "sources": [
+          {
+            "name": "The Star (Reuters): Thousands flood Mexico streets in protest over election rules",
+            "url": "https://www.thestar.com.my/news/world/2026/12/07/thousands-flood-mexico-streets-in-protest-over-election-rules"
+          },
+          {
+            "name": "Internazionale (Reuters): Thousands flood Mexico streets in protest over election rules",
+            "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/06/thousands-flood-mexico-streets-in-protest-over-election-rules"
           }
         ],
         "confidence": "medium"
