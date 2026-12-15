@@ -101,6 +101,72 @@
     "actorsUpdated": "2026-10",
     "peace": [
       {
+        "date": "2026-12-11",
+        "kind": "ceasefire",
+        "summary": "After separate calls with Trump, Putin and Zelensky backed a US proposal for a Christmas and New Year holiday ceasefire, which Moscow later confirmed.",
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-09",
+        "kind": "mediation",
+        "summary": "Ukrainian, US and European officials discussed further peace talks and security guarantees, while Witkoff and Kushner spoke with Kremlin aide Ushakov about finalising a large prisoner exchange.",
+        "sources": [
+          {
+            "name": "The Spokesman-Review",
+            "url": "https://www.spokesman.com/stories/2026/dec/09/ukraine-us-and-european-negotiators-discuss-furthe/"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-07",
+        "kind": "talks",
+        "summary": "Kremlin spokesman Peskov said no new trilateral peace talks would take place before the end of 2026, pushing negotiations past Washington's January deadline.",
+        "sources": [
+          {
+            "name": "RBC-Ukraine",
+            "url": "https://newsukraine.rbc.ua/news/putin-s-office-says-no-new-round-of-ukraine-1796647525.html"
+          }
+        ]
+      },
+      {
+        "date": "2026-11-29",
+        "kind": "roadmap",
+        "summary": "Zelensky said Ukraine is ready for a ceasefire along the current front line to allow negotiations. This followed his 14 November proposal for a localized ceasefire near the Dnipro River, which the Kremlin ignored.",
+        "sources": [
+          {
+            "name": "Anadolu Agency",
+            "url": "https://www.aa.com.tr/en/world/zelenskyy-says-ukraine-ready-for-ceasefire-along-current-front-line/4141880"
+          }
+        ]
+      },
+      {
+        "date": "2026-11-12",
+        "kind": "mediation",
+        "summary": "US envoys Steve Witkoff and Jared Kushner travelled to Moscow for talks with Putin after the Abu Dhabi round. Reports said they hoped to win Russian agreement to bring Europe into the peace talks.",
+        "sources": [
+          {
+            "name": "Euronews",
+            "url": "https://www.euronews.com/2026/11/12/witkoff-and-kushner-arrive-in-moscow-seeking-putins-blessing-to-bring-europe-into-ukraine-"
+          }
+        ]
+      },
+      {
+        "date": "2026-11-11",
+        "kind": "talks",
+        "summary": "A US-mediated trilateral round of US-Ukraine-Russia talks in Abu Dhabi on 10–11 November 2026 ended without a breakthrough, producing only a prisoner exchange.",
+        "sources": [
+          {
+            "name": "The Intelligent – Kremlin rules out fresh Ukraine talks before 2027",
+            "url": "https://theintelligent.co.uk/international/2026/kremlin-rules-out-fresh-ukraine-talks-2027"
+          }
+        ]
+      },
+      {
         "date": "2026-10-09",
         "kind": "talks",
         "summary": "US envoys Witkoff and Kushner met Ukrainian, E3, European Commission and NATO officials in Miami. They discussed de-escalation before winter, energy security, grain exports and security guarantees ahead of the next US contact with Russia.",
@@ -176,6 +242,26 @@
       }
     ],
     "history": [
+      {
+        "date": "2026-12-15",
+        "intensity": "high",
+        "status": "A US-mediated trilateral round in Abu Dhabi on 10–11 November 2026 produced only a prisoner exchange. US envoys Witkoff and Kushner met Putin in Moscow on 12 November, and on 7 December the Kremlin said no new talks would take place before 2027. Fighting and strikes went on, including a large Russian missile and drone attack on 10–11 December. On 11 December Putin and Zelensky backed a US proposal for a Christmas and New Year ceasefire, and Moscow confirmed it by 14 December.",
+        "sources": [
+          {
+            "name": "Al Jazeera – Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire (11 Dec 2026)",
+            "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire"
+          },
+          {
+            "name": "IntelliNews – Kremlin says no new Ukraine peace talks are planned before 2027",
+            "url": "https://www.intellinews.com/kremlin-says-no-new-ukraine-peace-talks-are-planned-before-2027/"
+          },
+          {
+            "name": "Kyiv Post – ISW Russian Offensive Campaign Assessment, December 11, 2026",
+            "url": "https://www.kyivpost.com/post/92759"
+          }
+        ],
+        "confidence": "medium"
+      },
       {
         "date": "2026-10-19",
         "intensity": "high",
@@ -317,7 +403,29 @@
     "actorsUpdated": "2026-10",
     "peace": [
       {
-        "date": "2026-10-06",
+        "date": "2026-12-07",
+        "kind": "collapse",
+        "summary": "Army chief al-Burhan ruled out reconciliation with the RSF, saying the war would end only if the RSF surrendered and disarmed or was defeated.",
+        "sources": [
+          {
+            "name": "Sudan Tribune",
+            "url": "https://sudantribune.com/article/322117"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-02",
+        "kind": "collapse",
+        "summary": "The UAE withdrew from the Quad mediation group (US, Saudi Arabia, Egypt, UAE), splitting the main international forum for Sudan; US Secretary of State Rubio again called for a 60- to 90-day humanitarian ceasefire.",
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan"
+          }
+        ]
+      },
+      {
+        "date": "2026-10-07",
         "kind": "collapse",
         "summary": "Army chief al-Burhan rejected talks and vowed to retake all RSF-held territory.",
         "sources": [
@@ -351,6 +459,26 @@
       }
     ],
     "history": [
+      {
+        "date": "2026-12-15",
+        "intensity": "high",
+        "status": "Fighting stayed heavy from 19 October to 15 December 2026, and drone warfare grew. The UN reported on 6 November that drone strikes had killed at least 306 people in three weeks. The army said it repelled an RSF–SPLM-N attack near Ed Damazin in Blue Nile on 1 December. On 7 December, army chief al-Burhan ruled out reconciliation and demanded the RSF surrender. On 14 December, an RSF drone strike killed a woman in Khartoum, and Sudan warned of an RSF build-up on the Ethiopian border.",
+        "sources": [
+          {
+            "name": "Sudan Tribune – Sudan's army chief rules out reconciliation with RSF, demands surrender (7 Dec 2026)",
+            "url": "https://sudantribune.com/article/322117"
+          },
+          {
+            "name": "Al Jazeera – US urges Sudan ceasefire as UAE withdraws from Quad group (2 Dec 2026)",
+            "url": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan"
+          },
+          {
+            "name": "Al Jazeera – Drone attack on Sudan's capital Khartoum kills one (14 Dec 2026)",
+            "url": "https://www.aljazeera.com/news/2026/12/14/drone-attack-on-sudans-capital-khartoum-kills-one"
+          }
+        ],
+        "confidence": "medium"
+      },
       {
         "date": "2026-10-19",
         "intensity": "high",
@@ -571,6 +699,26 @@
     ],
     "history": [
       {
+        "date": "2026-12-15",
+        "intensity": "medium",
+        "status": "The October 2025 ceasefire is still formally in place, but Israeli strikes kept killing Palestinians through November and December 2026. Israel killed five people on 1 December, and on 6 December an Israeli air strike on an apartment in Gaza City's Daraj neighbourhood killed a senior Hamas commander. Gaza's Health Ministry put the toll since the truce at 1,739 killed by 6 December, up from 1,488 on 11 October. Displaced people's tents flooded in early December rains.",
+        "sources": [
+          {
+            "name": "Anadolu Agency",
+            "url": "https://www.aa.com.tr/en/world/5-palestinians-killed-in-fresh-israeli-attacks-in-gaza-amid-ceasefire-violations/4144152"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone"
+          },
+          {
+            "name": "ABNA (Gaza Health Ministry figures)",
+            "url": "https://en.abna24.com/news/1898354/Gaza-Health-Ministry-Death-toll-from-Israeli-war-rises-to-74-812"
+          }
+        ],
+        "confidence": "medium"
+      },
+      {
         "date": "2026-10-19",
         "intensity": "medium",
         "status": "The October 2025 ceasefire reached its first anniversary on 10 October 2026. More than 100 aid groups said it existed \"in name only\", and Gaza's Health Ministry reported 1,488 people killed between the start of the truce and 11 October. Israeli strikes killed more people on 14–15 October. Israel has still not let in contractors to build the base for the International Stabilization Force, and on 18 October Board of Peace envoy Nickolay Mladenov demanded that Israel let the force and the technocratic committee into Gaza.",
@@ -716,6 +864,39 @@
     "actorsUpdated": "2026-10",
     "peace": [
       {
+        "date": "2026-12-14",
+        "kind": "mediation",
+        "summary": "Italy said it would lead the military component of the new EU support mission in Lebanon and offered to host further Israel–Lebanon talks once Israel's new government is formed.",
+        "sources": [
+          {
+            "name": "Times of Israel",
+            "url": "https://www.timesofisrael.com/liveblog-december-14-2026/"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-02",
+        "kind": "talks",
+        "summary": "Israel and Lebanon were reported to be planning another US-mediated round of military talks the following week, focused on Hezbollah's disarmament and pilot zones in southern Lebanon.",
+        "sources": [
+          {
+            "name": "Yahoo News",
+            "url": "https://www.yahoo.com/news/world/articles/israel-lebanon-hold-round-military-233348404.html"
+          }
+        ]
+      },
+      {
+        "date": "2026-10-22",
+        "kind": "talks",
+        "summary": "US-mediated Israel–Lebanon military talks at CENTCOM in Tampa ended without a breakthrough, stalled over how Hezbollah's disarmament would be verified in exchange for Israeli withdrawal.",
+        "sources": [
+          {
+            "name": "MTV Lebanon",
+            "url": "https://www.mtv.com.lb/en/news/1750674"
+          }
+        ]
+      },
+      {
         "date": "2026-10-19",
         "kind": "talks",
         "summary": "Israel and Lebanon were set to hold US-hosted military talks at CENTCOM in Tampa on pilot zones, Lebanese army deployment and Israeli withdrawal; Lebanon said it would reject direct military coordination.",
@@ -772,6 +953,26 @@
       }
     ],
     "history": [
+      {
+        "date": "2026-12-15",
+        "intensity": "low",
+        "status": "US-mediated Israel–Lebanon military talks at CENTCOM in Tampa (20–22 Oct 2026) ended without a breakthrough over how Hezbollah's disarmament would be verified. Israeli strikes went on, but deaths were sporadic. On 4 Nov a drone strike killed a person in Qabrikha, the first such death since September, and on 14 Dec the IDF bombed Hezbollah sites in eastern Lebanon. In December, Hezbollah protests against a cabinet referral of a Hezbollah explosives case to the Judicial Council deepened its standoff with Beirut.",
+        "sources": [
+          {
+            "name": "The New Arab – Lebanon-Israel talks in US end without breakthrough",
+            "url": "https://www.newarab.com/news/lebanon-israel-talks-us-end-without-breakthrough"
+          },
+          {
+            "name": "Asharq Al-Awsat – Lebanon says Israeli strike kills one in south",
+            "url": "https://english.aawsat.com/arab-world/5337594-lebanon-says-israeli-strike-kills-one-south"
+          },
+          {
+            "name": "Times of Israel liveblog, 14 Dec 2026",
+            "url": "https://www.timesofisrael.com/liveblog-december-14-2026/"
+          }
+        ],
+        "confidence": "medium"
+      },
       {
         "date": "2026-10-19",
         "intensity": "medium",
@@ -919,6 +1120,28 @@
     "actorsUpdated": "2026-10",
     "peace": [
       {
+        "date": "2026-11-24",
+        "kind": "talks",
+        "summary": "Iran said it would not negotiate with the US on ending the conflict until seven unspecified conditions were met.",
+        "sources": [
+          {
+            "name": "The Washington Post (AP)",
+            "url": "https://www.washingtonpost.com/business/2026/11/24/mideast-iran-gaza-israel-houthis-libya-november-24-2026/22a549de-e7f3-11f1-8db0-6f1e3c389e7c_story.html"
+          }
+        ]
+      },
+      {
+        "date": "2026-11-02",
+        "kind": "talks",
+        "summary": "Iran's foreign minister Araghchi said intensive indirect exchanges with Washington were under way through mediators. Iran offered a two-day plan to reopen the Strait of Hormuz under strict conditions and resume nuclear talks.",
+        "sources": [
+          {
+            "name": "Al Arabiya",
+            "url": "https://english.alarabiya.net/News/middle-east/2026/11/02/iran-says-considering-twoday-plan-to-reopen-hormuz"
+          }
+        ]
+      },
+      {
         "date": "2026-10-18",
         "kind": "talks",
         "summary": "Iran's foreign minister Abbas Araghchi said Tehran was still reviewing US comments, received through intermediaries, on its September seven-day ceasefire proposal, and that its conditions for reopening Hormuz still stood.",
@@ -979,6 +1202,26 @@
       }
     ],
     "history": [
+      {
+        "date": "2026-12-15",
+        "intensity": "medium",
+        "status": "On 2 November 2026 Iran said it was in intensive indirect talks with the US through mediators and proposed a two-day plan to reopen Hormuz under strict conditions. By 24 November it refused talks until seven conditions were met. Attacks on shipping continued: on 13 December the IRGC said tankers hit mines in Hormuz. On 14 December Iran struck Kuwait's Ali Al Salem airbase, saying it was retaliating for an attempted US strike on Hengam Island. Trump said Israel would decide whether to renew strikes.",
+        "sources": [
+          {
+            "name": "Al Arabiya – Iran says in 'intensive' negotiations with US to avert war (2 Nov 2026)",
+            "url": "https://english.alarabiya.net/News/middle-east/2026/11/02/iran-says-considering-twoday-plan-to-reopen-hormuz"
+          },
+          {
+            "name": "Al Jazeera – Why has Iran struck Kuwait's airbase again? (14 Dec 2026)",
+            "url": "https://aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again"
+          },
+          {
+            "name": "CFR Global Conflict Tracker – Conflict With Iran",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/confrontation-between-united-states-and-iran"
+          }
+        ],
+        "confidence": "medium"
+      },
       {
         "date": "2026-10-19",
         "intensity": "high",
@@ -1127,6 +1370,17 @@
     "actorsUpdated": "2026-10",
     "peace": [
       {
+        "date": "2026-11-30",
+        "kind": "mediation",
+        "summary": "Houthi official Mahdi al-Mashat said the group had sent Saudi Arabia a proposal through Oman. It calls for a full ceasefire on land, sea and air, reopened airports and seaports, and the restart of Yemeni oil exports.",
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/11/30/houthis-say-peace-proposal-sent-to-oman-for-mediation-with-saudis"
+          }
+        ]
+      },
+      {
         "date": "2026-09-08",
         "kind": "collapse",
         "summary": "The 2022 de facto truce broke as the Houthis struck Saudi cities and oil sites.",
@@ -1172,6 +1426,26 @@
       }
     ],
     "history": [
+      {
+        "date": "2026-12-15",
+        "intensity": "high",
+        "status": "Fighting grew heavier from late October to mid-December 2026 on the Taiz, al-Jawf and Marib fronts. On 25 November the Houthis struck Jizan port, and on 9 December they claimed attacks on Jeddah port and power plants in Jizan and Farasan. A Houthi projectile hit Riyadh's Kingdom Tower in early December, injuring 13 people. On 30 November the Houthis sent a ceasefire proposal through Oman, but coalition and government strikes on Taiz continued through 14 December.",
+        "sources": [
+          {
+            "name": "CFR Global Conflict Tracker – Conflict in Yemen and the Red Sea",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/war-yemen"
+          },
+          {
+            "name": "Al Jazeera – Houthis say 'peace' proposal sent to Oman for mediation with Saudis",
+            "url": "https://www.aljazeera.com/news/2026/11/30/houthis-say-peace-proposal-sent-to-oman-for-mediation-with-saudis"
+          },
+          {
+            "name": "Al Jazeera – Yemen coalition launches dozens of attacks on Houthis along Taiz front",
+            "url": "https://www.aljazeera.com/news/2026/12/14/yemen-coalition-launches-dozens-of-attacks-on-houthis-along-taiz-front"
+          }
+        ],
+        "confidence": "medium"
+      },
       {
         "date": "2026-10-19",
         "intensity": "high",
@@ -1329,6 +1603,17 @@
     "actorsUpdated": "2026-10",
     "peace": [
       {
+        "date": "2026-11",
+        "kind": "agreement",
+        "summary": "In an interview published on 30 November 2026, Mazloum Abdi said Damascus and the former SDF had agreed that all SDF fighters, not just some, would join the Syrian army.",
+        "sources": [
+          {
+            "name": "Kurdpress",
+            "url": "https://www.kurdpress.com/en/news/2803010/Agreement-has-been-reached-for-all-SDF-forces-to-join-the-Syrian-army-8mnkod4g"
+          }
+        ]
+      },
+      {
         "date": "2026-08-25",
         "kind": "agreement",
         "summary": "The SDF announced its merger into the Syrian army.",
@@ -1363,6 +1648,26 @@
       }
     ],
     "history": [
+      {
+        "date": "2026-12-15",
+        "intensity": "low",
+        "status": "Integration of the former SDF continued but remained incomplete. Türkiye said on 16 November 2026 that it was falling short, and on 30 November Mazloum Abdi said all SDF forces had been agreed to join the army. Sweida remains under the control of Hikmat al-Hijri's forces, and tensions there were reported in November. At the Doha Forum on 5 December, al-Sharaa said Israel had repeatedly backed away from agreements. The security pact remains unsigned, and the UN Security Council described Syria's progress as fragile on 11 December.",
+        "sources": [
+          {
+            "name": "Hürriyet Daily News – Türkiye says SDF integration in Syria falls short",
+            "url": "https://www.hurriyetdailynews.com/turkiye-says-sdf-integration-in-syria-falls-short-229485"
+          },
+          {
+            "name": "Kurdpress – Agreement reached for all SDF forces to join the Syrian army",
+            "url": "https://www.kurdpress.com/en/news/2803010/Agreement-has-been-reached-for-all-SDF-forces-to-join-the-Syrian-army-8mnkod4g"
+          },
+          {
+            "name": "TBS News – Syria's Sharaa says Israel repeatedly backed away from potential agreements",
+            "url": "https://www.tbsnews.net/worldbiz/middle-east/syrias-sharaa-says-israel-repeatedly-backed-away-potential-agreements-1624556"
+          }
+        ],
+        "confidence": "medium"
+      },
       {
         "date": "2026-10-07",
         "intensity": "low",
@@ -1401,8 +1706,7 @@
           }
         ]
       }
-    ],
-    "lastChecked": "2026-10-19"
+    ]
   },
   {
     "id": "myanmar",
@@ -1558,7 +1862,8 @@
           }
         ]
       }
-    ]
+    ],
+    "lastChecked": "2026-12-15"
   },
   {
     "id": "sahel",
@@ -1716,7 +2021,8 @@
           }
         ]
       }
-    ]
+    ],
+    "lastChecked": "2026-12-15"
   },
   {
     "id": "drc-east",
@@ -1855,6 +2161,26 @@
       }
     ],
     "history": [
+      {
+        "date": "2026-12-15",
+        "intensity": "high",
+        "status": "On 29 November 2026, the Kabila-led FRN coalition, which includes M23, launched an offensive south through the Ruzizi Plain towards Uvira. It took Luvungi, about 65 km north of the city, around 30 November, while fighting continued near Minembwe and the High Plateaux. The IRC said at least 1,725 people had fled into Burundi by early December. On 11 December, HRW warned of renewed risks to civilians. M23/FRN still holds Goma and Bukavu.",
+        "sources": [
+          {
+            "name": "Human Rights Watch – New Fighting in DR Congo Renews Concerns for Protection of Civilians (11 Dec 2026)",
+            "url": "https://www.hrw.org/news/2026/12/11/new-fighting-in-dr-congo-renews-concerns-for-protection-of-civilians"
+          },
+          {
+            "name": "The Defense Post – Western Contact Group Tells Congo Rebels to Halt Advance on Uvira (6 Dec 2026)",
+            "url": "https://thedefensepost.com/2026/12/06/western-contact-group-tells-congo-rebels-to-halt-advance-on-uvira/"
+          },
+          {
+            "name": "Daily Trust/AFP – Anti-government fighters advance, threatening strategic city (2 Dec 2026)",
+            "url": "https://dailytrust.com/dr-congo-anti-government-fighters-advance-threatening-strategic-city/"
+          }
+        ],
+        "confidence": "medium"
+      },
       {
         "date": "2026-10-19",
         "intensity": "medium",
@@ -2037,7 +2363,7 @@
         ]
       }
     ],
-    "lastChecked": "2026-10-19"
+    "lastChecked": "2026-12-15"
   },
   {
     "id": "ethiopia",
@@ -2206,7 +2532,8 @@
           }
         ]
       }
-    ]
+    ],
+    "lastChecked": "2026-12-15"
   },
   {
     "id": "south-sudan",
@@ -2343,7 +2670,7 @@
         ]
       }
     ],
-    "lastChecked": "2026-10-19"
+    "lastChecked": "2026-12-15"
   },
   {
     "id": "haiti",
@@ -2413,6 +2740,17 @@
     "actorsUpdated": "2026-10",
     "peace": [
       {
+        "date": "2026-10-28",
+        "kind": "roadmap",
+        "summary": "Haiti's Provisional Electoral Council published a revised calendar that sets the first round of presidential and legislative elections for 18 July 2027 and a runoff for 4 October 2027.",
+        "sources": [
+          {
+            "name": "Haitian Times",
+            "url": "https://haitiantimes.com/2026/10/29/haiti-postpones-elections-july-2027-decade-without-vote/"
+          }
+        ]
+      },
+      {
         "date": "2026-09-29",
         "kind": "mediation",
         "summary": "The Security Council extended the Gang Suppression Force to March 2027; elections set for 13 December 2026.",
@@ -2425,6 +2763,26 @@
       }
     ],
     "history": [
+      {
+        "date": "2026-12-15",
+        "intensity": "high",
+        "status": "The 13 December 2026 vote did not take place. The electoral council postponed it indefinitely on 7 October, and on 28 October it set a new first-round date of 18 July 2027. After four Salvadoran soldiers went missing on 18 October, El Salvador sent about 1,000 troops to Haiti. On 19 November, a police and contractor offensive in Martissant killed at least 34 suspected gang members. In early to mid-December, Salvadoran-led operations in Carrefour displaced thousands, and residents were evacuated by boat on 11–13 December.",
+        "sources": [
+          {
+            "name": "Haitian Times – Haiti postpones elections until July 2027",
+            "url": "https://haitiantimes.com/2026/10/29/haiti-postpones-elections-july-2027-decade-without-vote/"
+          },
+          {
+            "name": "Al Jazeera – Haiti evacuates thousands from city near capital as forces battle gangs",
+            "url": "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs"
+          },
+          {
+            "name": "Crisis Group – A Force in Pieces: The Security Complex Fighting Haiti's Gangs",
+            "url": "https://www.crisisgroup.org/rpt/latin-america-caribbean/haiti/113-force-pieces-security-complex-fighting-haitis-gangs"
+          }
+        ],
+        "confidence": "medium"
+      },
       {
         "date": "2026-10-19",
         "intensity": "high",
@@ -2567,6 +2925,26 @@
     ],
     "history": [
       {
+        "date": "2026-12-15",
+        "intensity": "high",
+        "status": "Fighting went on in the north-east between 19 October and 15 December 2026. On 16 and 17 November, insurgents attacked an APC campaign event in Monguno, Borno, and Boko Haram struck troops in Gwoza. Around 28 November, an ambush near Gwoza killed soldiers and civilians. On 7 December, troops repelled an ISWAP attack on the Wulgo base, and on 12 December suspected Boko Haram fighters killed four customs officers in Yobe. Bandit kidnappings went on in Kaduna and Niger states.",
+        "sources": [
+          {
+            "name": "Sahara Reporters",
+            "url": "https://saharareporters.com/2026/11/30/fresh-attack-borno-community-boko-haram-fighters-reportedly-kill-soldiers-civilians"
+          },
+          {
+            "name": "Voice of Nigeria",
+            "url": "https://von.gov.ng/nigerian-troops-repel-iswap-attack-neutralise-two-militants/"
+          },
+          {
+            "name": "The Guardian Nigeria",
+            "url": "https://guardian.ng/news/suspected-boko-haram-terrorists-kill-four-customs-personnel-in-yobe"
+          }
+        ],
+        "confidence": "medium"
+      },
+      {
         "date": "2026-10-19",
         "intensity": "high",
         "status": "Jihadist attacks in Borno went on after ISWAP's 7 October 2026 assault on the Kukawa base. On 13 October, insurgents attacked a military base in Guzamala LGA, killing about 15 soldiers and 5 militia members and burning military vehicles. Around 18 October, eight soldiers died when their patrol vehicle hit a landmine near the Cameroon border. Boko Haram also attacked communities in Adamawa, killing five security personnel and other people. Kidnappings and army rescue operations continued in Katsina and Zamfara.",
@@ -2698,6 +3076,26 @@
     ],
     "history": [
       {
+        "date": "2026-12-15",
+        "intensity": "medium",
+        "status": "From 15 to 25 November 2026, Islamic State Mozambique ran a wave of attacks in southern Cabo Delgado (Ancuabe, Montepuez, Balama, Namuno), killing at least 25 civilians and abducting more than 25. OCHA said 54,880 more people were displaced between 28 November and 7 December, some fleeing into Niassa and Nampula. On 8 December, Mozambican troops reportedly killed dozens of Naparama militia members in Namuno. Insurgents also killed six people in Nangade on 19 November.",
+        "sources": [
+          {
+            "name": "OCHA via ReliefWeb – Flash Update No. 2, 8 Dec 2026",
+            "url": "https://reliefweb.int/report/mozambique/mozambique-escalating-violence-and-new-displacement-cabo-delgado-flash-update-no-2-08-december-2026"
+          },
+          {
+            "name": "Zitamar/ACLED – Mozambique Conflict Monitor Update: December 2026",
+            "url": "https://www.zitamar.com/mozambique-conflict-monitor-update-december-2026/"
+          },
+          {
+            "name": "DefenceWeb – Troops who massacred Naparama identified as EU-trained platoons",
+            "url": "https://defenceweb.co.za/land/land-land/troops-who-massacred-naparama-in-cabo-delgado-identified-as-eu-trained-platoons/"
+          }
+        ],
+        "confidence": "high"
+      },
+      {
         "date": "2026-10-07",
         "intensity": "medium",
         "status": "TotalEnergies lifted force majeure and restarted construction at Afungi on 29 January 2026, with the site guarded by Rwandan troops whose deployment was extended. Islamic State Mozambique kept up near-weekly attacks, abducting dozens of fishermen near Macomia in August 2026 and raiding villages in Mocímboa da Praia, Muidumbe and Nangade through September 2026, displacing hundreds at a time.",
@@ -2735,8 +3133,7 @@
           }
         ]
       }
-    ],
-    "lastChecked": "2026-10-19"
+    ]
   },
   {
     "id": "colombia",
@@ -2848,6 +3245,26 @@
       }
     ],
     "history": [
+      {
+        "date": "2026-12-15",
+        "intensity": "medium",
+        "status": "Violence escalated between late October and mid-December 2026. Government air strikes killed 8 ELN fighters in the southwest on 22 October, 8 Clan del Golfo members in Tarazá, Antioquia, on 11 November, and 5 ELN fighters in Valle del Cauca around 22 November. ELN drone attacks killed 3 soldiers at a base in Bolívar on 30 November, killed 3 people in Ábrego, Catatumbo, around 9-10 December, and killed 6 soldiers there on 13 December. No talks are under way.",
+        "sources": [
+          {
+            "name": "SCMP (AFP): Surging guerrilla violence leaves 19 dead in Colombia",
+            "url": "https://www.scmp.com/news/world/americas/article/3378059/surging-guerrilla-violence-leaves-19-dead-colombia"
+          },
+          {
+            "name": "Infobae: Confirman la muerte de dos militares más tras ataque del ELN con drones en Bolívar",
+            "url": "https://www.infobae.com/colombia/2026/12/01/confirman-la-muerte-de-dos-militares-mas-tras-ataque-del-eln-con-drones-en-bolivar-ya-son-tres-las-victimas/"
+          },
+          {
+            "name": "El Universal: Bombardeo deja ocho miembros del Clan del Golfo sin vida",
+            "url": "https://www.eluniversal.com.co/colombia/2026/11/11/bombardeo-deja-ocho-muertos-del-clan-del-golfo-entre-ellos-alias-negro-perea/"
+          }
+        ],
+        "confidence": "medium"
+      },
       {
         "date": "2026-10-19",
         "intensity": "medium",
@@ -2970,6 +3387,26 @@
     "actorsUpdated": "2026-10",
     "peace": [],
     "history": [
+      {
+        "date": "2026-12-15",
+        "intensity": "medium",
+        "status": "Fighting between Sinaloa Cartel factions continued in Culiacán and Mazatlán through November 2026. On 17 November gunmen killed three people at two businesses in Culiacán. On 8–9 November authorities arrested Rafael Álvarez ('R2'), a regional CJNG leader. A series of bombs hit Zacatecas on 1 December. On 9 December Sheinbaum said daily homicides had fallen to 42.2 in November 2026, 51% below September 2024. Analysts question these figures.",
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/11/9/mexico-arrests-major-leader-of-jalisco-cartel"
+          },
+          {
+            "name": "Manila Times (AFP)",
+            "url": "https://www.manilatimes.net/2026/12/02/world/americas-emea/series-of-bombs-shake-north-central-mexico-as-cartel-turf-war-rages/2481608"
+          },
+          {
+            "name": "Rio Times",
+            "url": "https://www.riotimesonline.com/culiacan-shootings-two-shops-three-dead-2026"
+          }
+        ],
+        "confidence": "medium"
+      },
       {
         "date": "2026-10-19",
         "intensity": "medium",
@@ -3115,6 +3552,26 @@
     ],
     "history": [
       {
+        "date": "2026-12-15",
+        "intensity": "latent",
+        "status": "The May 2025 ceasefire held from October to mid-December 2026, but relations stayed frozen. On 20–22 November, Pakistan's climate minister Musadik Malik attended an SCO forum in New Delhi, the first Pakistani ministerial visit to India since 2023. At the UN Water Conference in Abu Dhabi on 8–11 December, India said it would keep the Indus Waters Treaty in abeyance. In Kashmir, a militant attack in Kulgam on 11 November wounded three CRPF personnel, and the suspected attacker was killed on 18 November.",
+        "sources": [
+          {
+            "name": "IISS – Fragile India–Pakistan ties (Nov 2026)",
+            "url": "https://www.iiss.org/online-analysis/online-analysis/2026/11/fragile-indiapakistan-ties/"
+          },
+          {
+            "name": "Geo News – Pakistan's climate change minister in Delhi for SCO forum",
+            "url": "https://www.geo.tv/latest/691910-pakistans-climate-change-minister-in-delhi-to-attend-sco-dialogue-forum"
+          },
+          {
+            "name": "Washington Post/AP – Indian troops kill militant in southern Kashmir (18 Nov 2026)",
+            "url": "https://www.washingtonpost.com/world/2026/11/18/kashmir-india-pakistan-fighting-militant/a6232210-e31e-11f1-a99e-b3e3805c6b8b_story.html"
+          }
+        ],
+        "confidence": "medium"
+      },
+      {
         "date": "2026-10-07",
         "intensity": "latent",
         "status": "The May 2025 ceasefire has held but relations stayed frozen. A Hague arbitration court ruled on 31 August 2026 that the Indus Waters Treaty remains in force and India cannot hold it in abeyance; India rejected the award. Indian and Pakistani warships collided in the Arabian Sea on 15 September 2026, and an Indian border-force shooting of two Pakistani civilians near Kasur on 2 October drew mutual diplomatic protests.",
@@ -3152,8 +3609,7 @@
           }
         ]
       }
-    ],
-    "lastChecked": "2026-10-19"
+    ]
   },
   {
     "id": "pakistan-afghanistan",
@@ -3265,6 +3721,26 @@
     ],
     "history": [
       {
+        "date": "2026-12-15",
+        "intensity": "medium",
+        "status": "Taliban and Pakistani forces clashed repeatedly along the border from 29 October 2026, including at Angoor Adda and Torkham on 1 November. On 11 November a TTP ambush killed 10 police in Kohat, and Pakistan reported more than 90 militants killed in operations through 19 November. After a 5 December militant attack on the Reko Diq mine in Balochistan, Pakistan struck Nimroz on 7–8 December, and the Taliban said it hit back with strikes in Nushki. Pakistan disputes the Taliban's account.",
+        "sources": [
+          {
+            "name": "FDD's Long War Journal – Taliban and Pakistan exchange airstrikes following militant attack in southwest Pakistan (10 Dec 2026)",
+            "url": "https://www.longwarjournal.org/archives/2026/12/taliban-and-pakistan-exchange-airstrikes-following-militant-attack-in-southwest-pakistan.php"
+          },
+          {
+            "name": "FDD's Long War Journal – Taliban–Pakistan border clashes continue, TTP attack kills 10 Pakistani police (12 Nov 2026)",
+            "url": "https://www.longwarjournal.org/archives/2026/11/taliban-pakistan-border-clashes-continue-ttp-attack-kills-10-pakistani-police.php"
+          },
+          {
+            "name": "Crisis Group CrisisWatch – Pakistan (November 2026)",
+            "url": "https://www.crisisgroup.org/asia-pacific/south-asia/pakistan"
+          }
+        ],
+        "confidence": "medium"
+      },
+      {
         "date": "2026-10-07",
         "intensity": "high",
         "status": "After TTP attacks in February 2026, Pakistan bombed Kabul and Kandahar and declared open war on the Afghan Taliban on 27 February 2026; a March strike on a Kabul hospital killed hundreds. China-hosted talks in April failed and strikes continued, with the UN mission recording over 1,100 Afghan civilian casualties in 2026. Fresh Pakistani air strikes on 21 to 30 September 2026 and TTP attacks in Khyber Pakhtunkhwa kept the war active into October.",
@@ -3302,8 +3778,7 @@
           }
         ]
       }
-    ],
-    "lastChecked": "2026-10-19"
+    ]
   },
   {
     "id": "libya",
@@ -3487,7 +3962,8 @@
           }
         ]
       }
-    ]
+    ],
+    "lastChecked": "2026-12-15"
   },
   {
     "id": "thailand-cambodia",
@@ -3647,7 +4123,7 @@
         ]
       }
     ],
-    "lastChecked": "2026-10-19"
+    "lastChecked": "2026-12-15"
   },
   {
     "id": "taiwan-strait",
@@ -3724,6 +4200,26 @@
       }
     ],
     "history": [
+      {
+        "date": "2026-12-15",
+        "intensity": "latent",
+        "status": "In early November 2026, AEI and ISW reported that the PLA appeared to be running a large exercise east of Taiwan without announcing it. They said it simulated isolating the island and was larger than the December 2025 Justice Mission drills. G7 foreign ministers said on 11 November that China's actions threatened regional stability. Taiwan counted 294 PLA air sorties in November, a 2026 high, and the PLA held combat-readiness patrols on 5 and 13 November. Activity fell back to low daily levels in early December.",
+        "sources": [
+          {
+            "name": "Taiwan Security Monitor – Strait Snapshot, November 2026 Update",
+            "url": "https://tsm.schar.gmu.edu/strait-snapshot-november-2026-update/"
+          },
+          {
+            "name": "Taipei Times – PLA may be simulating Taiwan isolation: report (8 Nov 2026)",
+            "url": "https://www.taipeitimes.com/News/front/archives/2026/11/08/2003867351"
+          },
+          {
+            "name": "The Diplomat – Beyond a Taiwan Blockade: the PLA's 'silent military exercise' (11 Nov 2026)",
+            "url": "https://thediplomat.com/2026/11/beyond-a-taiwan-blockade-the-strategic-implications-behind-the-plas-silent-military-exercise/"
+          }
+        ],
+        "confidence": "medium"
+      },
       {
         "date": "2026-10-19",
         "intensity": "latent",
@@ -3883,6 +4379,26 @@
     ],
     "history": [
       {
+        "date": "2026-12-15",
+        "intensity": "latent",
+        "status": "On 21–22 October 2026, Kim Yo Jong accused South Korean troops of firing warning shots and broadcasts at two border locations. She said new 'counter means' were on standby along the border and that anti-South loudspeakers would be ready within days. On 27 November, Seoul sent six rescued North Korean fishermen home. After Kim Jong Un's state visit to China, the North fired short-range ballistic missiles on 9 and 10 December. On 15 December it said it would revise its nuclear buildup goals and named Japan as a target. No talks took place.",
+        "sources": [
+          {
+            "name": "UPI – Kim Yo Jong says border loudspeakers ready within days (22 Oct 2026)",
+            "url": "https://www.upi.com/Top_News/World-News/2026/10/22/Kim-Yo-Jong-North-Korea-border-loudspeakers-DMZ/4611792653976/"
+          },
+          {
+            "name": "The Defense Post – North Korea fires missiles for second straight day (10 Dec 2026)",
+            "url": "https://thedefensepost.com/2026/12/10/north-korea-missiles-second-day/"
+          },
+          {
+            "name": "Reuters via Yahoo – North Korea to revise nuclear buildup plans, names Japan as target (15 Dec 2026)",
+            "url": "https://uk.news.yahoo.com/north-korea-revise-nuclear-buildup-221624264.html"
+          }
+        ],
+        "confidence": "medium"
+      },
+      {
         "date": "2026-10-19",
         "intensity": "latent",
         "status": "North Korea kept testing weapons after the 3 October IRBM launch. State media reported a tactical ballistic missile test on 12 October, submarine-launched strategic cruise missiles on 14 October and an AI-equipped torpedo test around 17 October. On 19 October Kim Yo Jong called the border 'very unstable' and blamed Seoul. She said Pyongyang is considering resuming loudspeaker broadcasts and deploying more tactical strike weapons along the border. Seoul reported a fourth suspected North Korean mine found this month. No talks took place.",
@@ -4033,6 +4549,18 @@
     ],
     "history": [
       {
+        "date": "2026-12-15",
+        "intensity": "low",
+        "status": "Chinese coast guard ships kept confronting Philippine vessels after the October 2026 incidents. In early December 2026 they reportedly used water cannons against a Philippine Coast Guard vessel. On 8 December 2026 New Zealand's embassy in Manila and two other countries added their voices to international concern over the China Coast Guard's 'dangerous actions'. Neither side has reported deaths, and the dispute remains one of sporadic coercion without combat.",
+        "sources": [
+          {
+            "name": "The Manila Times",
+            "url": "https://www.manilatimes.net/2026/12/08/news/three-more-countries-call-out-china-coast-guard-over-dangerous-actions-vs-ph-vessel/2485509"
+          }
+        ],
+        "confidence": "low"
+      },
+      {
         "date": "2026-10-19",
         "intensity": "low",
         "status": "On 8 October 2026, Chinese coast guard ships fired a water cannon at Philippine boats and followed them while the Philippine Coast Guard evacuated a sick or injured navy serviceman from a disputed outpost. USNI reported on 9 October that incidents had spiked across the South China Sea and Luzon Strait. China's Liaoning carrier group sailed through the Luzon Strait into the South China Sea on 15 October, and by 19 October the two governments were trading sharp public statements.",
@@ -4176,6 +4704,39 @@
     "actorsUpdated": "2026-10",
     "peace": [
       {
+        "date": "2026-11-23",
+        "kind": "agreement",
+        "summary": "Armenia announced the launch of preparatory construction on the US-backed TRIPP transit route in its southern Syunik province.",
+        "sources": [
+          {
+            "name": "Caspianpost",
+            "url": "https://caspianpost.com/analytics/after-the-us-azerbaijan-summit-what-s-next-for-tripp"
+          }
+        ]
+      },
+      {
+        "date": "2026-11-23",
+        "kind": "roadmap",
+        "summary": "Armenia published a draft new constitution without the Nagorno-Karabakh reunification reference, meeting part of Baku's precondition; a referendum is still required.",
+        "sources": [
+          {
+            "name": "Armenpress",
+            "url": "https://armenpress.am/en/article/1266342"
+          }
+        ]
+      },
+      {
+        "date": "2026-11-12",
+        "kind": "talks",
+        "summary": "Pashinyan and Aliyev met on the sidelines of the European Political Community summit in Dublin to discuss the peace process, the TRIPP route, trade, water and border delimitation.",
+        "sources": [
+          {
+            "name": "Anadolu Agency",
+            "url": "https://aa.com.tr/en/eurasia/aliyev-pashinyan-discuss-advancing-azerbaijan-armenia-peace-process-in-dublin/4123428"
+          }
+        ]
+      },
+      {
         "date": "2026-10-15",
         "kind": "roadmap",
         "summary": "Pashinyan said at a government meeting that Armenia aims to sign and ratify the initialled peace treaty with Azerbaijan by 2031.",
@@ -4214,6 +4775,26 @@
       }
     ],
     "history": [
+      {
+        "date": "2026-12-15",
+        "intensity": "latent",
+        "status": "Pashinyan and Aliyev met on 12 November 2026 at the European Political Community summit in Dublin and discussed TRIPP, trade and border delimitation. On 23 November Armenia published a draft constitution that drops the Nagorno-Karabakh reference and launched preparatory TRIPP work in Syunik. Armenia's parliament has ratified the TRIPP route, but as of 15 December the peace treaty is still unsigned and the referendum Baku demands has not been scheduled.",
+        "sources": [
+          {
+            "name": "Anadolu Agency",
+            "url": "https://aa.com.tr/en/eurasia/aliyev-pashinyan-discuss-advancing-azerbaijan-armenia-peace-process-in-dublin/4123428"
+          },
+          {
+            "name": "Armenpress",
+            "url": "https://armenpress.am/en/article/1266342"
+          },
+          {
+            "name": "JURIST",
+            "url": "https://www.jurist.org/commentary/2026/12/armenia-azerbaijan-peace-deal-would-shut-down-icj-cases-before-any-ruling/"
+          }
+        ],
+        "confidence": "medium"
+      },
       {
         "date": "2026-10-19",
         "intensity": "latent",
@@ -4339,6 +4920,17 @@
     "actorsUpdated": "2026-10",
     "peace": [
       {
+        "date": "2026-11",
+        "kind": "agreement",
+        "summary": "Acting president Delcy Rodríguez and US Defence Secretary Pete Hegseth signed an agreement in Venezuela to restore bilateral military cooperation, including training and equipment upgrades, according to state broadcaster VTV.",
+        "sources": [
+          {
+            "name": "Morning Star",
+            "url": "https://www.morningstaronline.co.uk/article/venezuela-signs-deal-restore-military-ties-us"
+          }
+        ]
+      },
+      {
         "date": "2026-10-09",
         "kind": "talks",
         "summary": "The US State Department said US-backed reconciliation talks between Venezuela's interim government and the 2015 National Assembly delegation had made concrete progress, with a third round set to begin on 14 October.",
@@ -4362,6 +4954,18 @@
       }
     ],
     "history": [
+      {
+        "date": "2026-12-15",
+        "intensity": "low",
+        "status": "Around 19 November 2026, Venezuela's acting president Delcy Rodríguez and visiting US Defence Secretary Pete Hegseth signed an agreement to restore military cooperation, which had been cut more than two decades earlier. Rodríguez said the deal covers military training and equipment upgrades. No new US strikes on Venezuelan territory were found between 19 October and 15 December 2026, but searches were limited.",
+        "sources": [
+          {
+            "name": "Morning Star",
+            "url": "https://www.morningstaronline.co.uk/article/venezuela-signs-deal-restore-military-ties-us"
+          }
+        ],
+        "confidence": "low"
+      },
       {
         "date": "2026-10-19",
         "intensity": "low",
@@ -4494,6 +5098,26 @@
     ],
     "history": [
       {
+        "date": "2026-12-15",
+        "intensity": "low",
+        "status": "Sporadic violence continued in Cameroon's Northwest and Southwest regions from late October to mid-December 2026, and no peace talks took place. On 24 November 2026, separatist leader Lucas Cho Ayaba of the Ambazonia Governing Council pleaded not guilty in an Oslo court to charges of remotely planning attacks on civilians. On 23 November, media reported that former fighters faced fears of arrest and failed reintegration, while Crisis Group reported continued separatist ambushes on security forces.",
+        "sources": [
+          {
+            "name": "Al Jazeera – Cameroon separatist leader pleads not guilty at war crimes trial in Norway (2026-11-24)",
+            "url": "https://www.aljazeera.com/news/2026/11/24/cameroon-separatist-leader-pleads-not-guilty-in-war-crimes-trial"
+          },
+          {
+            "name": "Al Jazeera – Cameroon's ex-rebels caught between hiding and broken promises (2026-11-23)",
+            "url": "https://www.aljazeera.com/news/2026/11/23/cameroons-ex-rebels-caught-between-hiding-and-broken-promises"
+          },
+          {
+            "name": "Crisis Group – Cameroon",
+            "url": "https://www.crisisgroup.org/africa/central-africa/cameroon"
+          }
+        ],
+        "confidence": "medium"
+      },
+      {
         "date": "2026-10-19",
         "intensity": "low",
         "status": "Sporadic violence went on in Cameroon's Anglophone regions between 7 and 19 October 2026. Unidentified gunmen shot journalist Ambe Macmillan Awa in Bamenda (Northwest) in mid-October and killed a young girl in the same incident. Media reported that troops captured separatist commander 'General' Shaggy alive in Ekona (Southwest) on 16 October. No peace talks are under way, and analysts say separatist attacks continue as the crisis marks a decade.",
@@ -4619,6 +5243,28 @@
     "actorsUpdated": "2026-10",
     "peace": [
       {
+        "date": "2026-11-21",
+        "kind": "talks",
+        "summary": "Foreign Minister Araghchi said reopening Hormuz would be 'not difficult' if the US accepted Tehran's conditions, but said the strait would stay closed until then.",
+        "sources": [
+          {
+            "name": "Anadolu/aNews",
+            "url": "https://www.anews.com.tr/world/2026/11/21/iran-says-reopening-hormuz-not-difficult-if-us-accepts-tehrans-conditions"
+          }
+        ]
+      },
+      {
+        "date": "2026-11-02",
+        "kind": "talks",
+        "summary": "Iran said 'intensive' indirect exchanges with the US were under way and offered to reopen Hormuz and resume talks within two days, down from seven, if Washington accepted its conditions.",
+        "sources": [
+          {
+            "name": "Al Arabiya",
+            "url": "https://english.alarabiya.net/News/middle-east/2026/11/02/iran-says-considering-twoday-plan-to-reopen-hormuz"
+          }
+        ]
+      },
+      {
         "date": "2026-10-18",
         "kind": "talks",
         "summary": "Iranian Foreign Minister Araghchi said Tehran was reviewing US comments on its seven-day ceasefire and Hormuz reopening proposal, which he said was still on the table, though Iran's conditions had not changed.",
@@ -4653,6 +5299,26 @@
       }
     ],
     "history": [
+      {
+        "date": "2026-12-15",
+        "intensity": "medium",
+        "status": "On 2 November 2026 Iran said it could reopen the Strait of Hormuz and resume talks with the US within two days if Washington met its conditions, but no deal followed. Attacks on shipping continued: the IRGC claimed three tankers were hit on 8 November, three struck mines on 23 November and three more exploded on 29–30 November. UKMTO said traffic in the week to 9 December was still about 80% below pre-war levels, and the US blockade of Iran remains in place.",
+        "sources": [
+          {
+            "name": "Al Jazeera – Trump signals progress on Iran deal as Tehran pushes faster ceasefire (2 Nov 2026)",
+            "url": "https://www.aljazeera.com/news/2026/11/2/iran-pushing-accelerated-plan-for-ceasefire-talks-with-us"
+          },
+          {
+            "name": "CNBC – Third tanker hits naval mine in Strait of Hormuz, IRGC claims (30 Nov 2026)",
+            "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html"
+          },
+          {
+            "name": "Iran International – Hormuz shipping traffic remained 80% below pre-war levels (UKMTO)",
+            "url": "https://www.iranintl.com/en/202612112484"
+          }
+        ],
+        "confidence": "medium"
+      },
       {
         "date": "2026-10-19",
         "intensity": "medium",
@@ -4760,6 +5426,39 @@
     "actorsUpdated": "2026-10",
     "peace": [
       {
+        "date": "2026-12",
+        "kind": "roadmap",
+        "summary": "Prime Minister al-Zaidi set a 15 December deadline for Kataib Hezbollah to withdraw from Jurf al-Sakhar, testing whether the militias will comply with disarmament.",
+        "sources": [
+          {
+            "name": "The National",
+            "url": "https://www.thenationalnews.com/news/mena/2026/12/13/iraqs-al-zaidi-tests-militias-resolve-with-deadline-for-jurf-al-sakhar-withdrawal/"
+          }
+        ]
+      },
+      {
+        "date": "2026-11-20",
+        "kind": "agreement",
+        "summary": "Iraqi security forces deployed to Jurf al-Sakhar after a deal with Kataib Hezbollah, which had refused on 17 November to leave the stronghold.",
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/11/20/iraqi-forces-deploy-to-jurf-al-sakhar-after-deal-with-iran-backed-group"
+          }
+        ]
+      },
+      {
+        "date": "2026-11-12",
+        "kind": "roadmap",
+        "summary": "An aide to Prime Minister al-Zaidi said no militia disarmament deal would be reached in 2026 and confirmed June 2027 as the new deadline, adding that two militias were resisting negotiations.",
+        "sources": [
+          {
+            "name": "The National",
+            "url": "https://www.thenationalnews.com/news/uk/2026/11/12/no-deadline-for-disarming-militias-this-year-says-iraqi-prime-ministers-aide/"
+          }
+        ]
+      },
+      {
         "date": "2026-10",
         "kind": "talks",
         "summary": "Prime Minister al-Zaidi pressed factions to bring weapons under state control by June 2027.",
@@ -4772,6 +5471,26 @@
       }
     ],
     "history": [
+      {
+        "date": "2026-12-15",
+        "intensity": "latent",
+        "status": "There have been no reported US or militia strikes since the previous assessment. The confrontation is now a standoff between Baghdad and the militias over disarmament. On 16 November 2026 Iraq ordered troops into Kataib Hezbollah's stronghold at Jurf al-Sakhar during an oil-smuggling investigation, and on 20 November security forces deployed there after a deal with the group. Prime Minister al-Zaidi then set a 15 December deadline for Kataib Hezbollah to withdraw, and is planning military courts for the PMF.",
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/11/20/iraqi-forces-deploy-to-jurf-al-sakhar-after-deal-with-iran-backed-group"
+          },
+          {
+            "name": "The National",
+            "url": "https://www.thenationalnews.com/news/mena/2026/12/13/iraqs-al-zaidi-tests-militias-resolve-with-deadline-for-jurf-al-sakhar-withdrawal/"
+          },
+          {
+            "name": "The National",
+            "url": "https://www.thenationalnews.com/news/uk/2026/11/12/no-deadline-for-disarming-militias-this-year-says-iraqi-prime-ministers-aide/"
+          }
+        ],
+        "confidence": "medium"
+      },
       {
         "date": "2026-10-07",
         "intensity": "low",
@@ -4787,8 +5506,7 @@
           }
         ]
       }
-    ],
-    "lastChecked": "2026-10-19"
+    ]
   },
   {
     "id": "balochistan",
@@ -4842,6 +5560,26 @@
     "peace": [],
     "history": [
       {
+        "date": "2026-12-15",
+        "intensity": "medium",
+        "status": "Fighting picked up in early December 2026. On 5 December, a Pakistani official said gunmen attacked a mining camp in Balochistan, linked to the Reko Diq project in Chagai, killing four civilians and one member of the security forces. About two dozen people, including foreign nationals, were still being held hostage. On 12 December, a BLA attack in Lasbela killed eight security personnel and one civilian. Security forces said they killed all seven attackers and evacuated more than 1,000 workers. The army also reported operations that killed 16 militants in early December, and there is still no peace process.",
+        "sources": [
+          {
+            "name": "NPR via WFSU: Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
+            "url": "https://news.wfsu.org/npr-news/2026-12-05/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage"
+          },
+          {
+            "name": "ThePrint (PTI): Nine shot dead by militants in Balochistan ambush",
+            "url": "https://theprint.in/world/nine-shot-dead-by-militants-in-balochistan-ambush/3125377/"
+          },
+          {
+            "name": "IANS: Over 23 Pakistani personnel killed in 20 attacks across Balochistan, says BLA",
+            "url": "https://ianslive.in/over-23-pakistani-personnel-killed-in-20-attacks-across-balochistan-says-bla--20261210140624"
+          }
+        ],
+        "confidence": "medium"
+      },
+      {
         "date": "2026-10-07",
         "intensity": "medium",
         "status": "ACLED recorded more than 540 armed clashes between Baloch militants and security forces from January to August 2026, up from 299 in the same period of 2025, with rising attacks on mining and transport infrastructure. Fighting continued into autumn 2026 with no negotiation track.",
@@ -4856,7 +5594,6 @@
           }
         ]
       }
-    ],
-    "lastChecked": "2026-10-19"
+    ]
   }
 ]

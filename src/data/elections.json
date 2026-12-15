@@ -8,7 +8,7 @@
       "iso": "AFG",
       "date": null,
       "type": "general",
-      "note": "No national election is scheduled. The Taliban's Islamic Emirate does not hold elections and has shown no intention to hold any.",
+      "note": "No national election is scheduled. The Taliban government does not hold elections and has not said it plans to.",
       "sources": [
         {
           "name": "BTI 2026 Afghanistan Country Report",
@@ -19,7 +19,7 @@
           "url": "https://en.wikipedia.org/wiki/List_of_next_general_elections"
         }
       ],
-      "verified": "2026-10-19"
+      "verified": "2026-12-15"
     },
     {
       "iso": "AGO",
@@ -180,9 +180,13 @@
     {
       "iso": "BFA",
       "date": null,
-      "type": "general",
-      "note": "There is no election date. The military government has postponed elections, with only a general target of 2029.",
+      "type": "presidential",
+      "note": "I found no scheduled election. The transition charter extends military rule to July 2029, and that is only a general target.",
       "sources": [
+        {
+          "name": "BTI 2026 Burkina Faso Country Report",
+          "url": "https://bti-project.org/en/reports/country-report/BFA"
+        },
         {
           "name": "BTI 2026 Burkina Faso Country Dashboard",
           "url": "https://bti-project.org/en/reports/country-dashboard/BFA"
@@ -192,7 +196,7 @@
           "url": "https://en.wikipedia.org/wiki/List_of_next_general_elections"
         }
       ],
-      "verified": "2026-10-19"
+      "verified": "2026-12-15"
     },
     {
       "iso": "BGD",
@@ -208,10 +212,14 @@
     },
     {
       "iso": "BGR",
-      "date": "2026-10-25",
-      "type": "presidential",
-      "note": "First round. If no candidate wins 50% of the vote, a runoff will be held on November 1, 2026. Date set by the National Assembly on July 29, 2026.",
+      "date": "2030-06-30",
+      "type": "legislative",
+      "note": "Latest legal date for the next parliamentary election; the 2026 presidential vote took place on Oct 25 and Nov 1, and the last snap parliamentary election was on Apr 19, 2026",
       "sources": [
+        {
+          "name": "Wikipedia – Next Bulgarian parliamentary election",
+          "url": "https://en.wikipedia.org/wiki/Next_Bulgarian_parliamentary_election"
+        },
         {
           "name": "Sofia Globe",
           "url": "https://sofiaglobe.com/2026/07/29/bulgaria-sets-october-25-date-for-2026-presidential-elections/"
@@ -221,7 +229,8 @@
           "url": "https://en.wikipedia.org/wiki/List_of_next_general_elections"
         }
       ],
-      "verified": "2026-10-19"
+      "verified": "2026-12-15",
+      "deadline": true
     },
     {
       "iso": "BHR",
@@ -297,10 +306,14 @@
     },
     {
       "iso": "BRA",
-      "date": "2026-10-25",
-      "type": "presidential",
-      "note": "Second-round runoff between Flávio Bolsonaro and Lula; first round held 2026-10-04",
+      "date": "2030-10-06",
+      "type": "general",
+      "note": "Next general election (presidential and congressional). The 2026 runoff took place on 2026-10-25. The 2030 first round is expected on the first Sunday of October, as set by law.",
       "sources": [
+        {
+          "name": "IPU Parline – Brazil Federal Senate",
+          "url": "https://data.ipu.org/parliament/BR/BR-UC01/election/BR-UC01-E20261004/"
+        },
         {
           "name": "Council on Foreign Relations",
           "url": "https://www.cfr.org/articles/brazils-2026-election-what-to-know-and-whats-at-stake"
@@ -314,7 +327,7 @@
           "url": "https://en.wikipedia.org/wiki/List_of_next_general_elections"
         }
       ],
-      "verified": "2026-10-19"
+      "verified": "2026-12-15"
     },
     {
       "iso": "BRB",
@@ -332,8 +345,12 @@
       "iso": "BRN",
       "date": null,
       "type": "legislative",
-      "note": "No change since the 2026-10-08 check. Brunei is an absolute monarchy and holds no national elections; the Sultan appoints the Legislative Council.",
+      "note": "No change since the 2026-10-19 check. Brunei is an absolute monarchy with no national elections, and the Sultan appoints the Legislative Council.",
       "sources": [
+        {
+          "name": "International IDEA – Electoral system for national legislature: Brunei Darussalam",
+          "url": "https://www.idea.int/answer/ans9380130424450"
+        },
         {
           "name": "Freedom House – Brunei: Freedom in the World 2023",
           "url": "https://freedomhouse.org/country/brunei/freedom-world/2023"
@@ -343,7 +360,7 @@
           "url": "https://en.wikipedia.org/wiki/List_of_next_general_elections"
         }
       ],
-      "verified": "2026-10-19"
+      "verified": "2026-12-15"
     },
     {
       "iso": "BTN",
@@ -395,10 +412,14 @@
     },
     {
       "iso": "CHE",
-      "date": "2026-12",
-      "type": "presidential",
-      "note": "Federal Assembly elects the 2027 President during the December winter session; exact day not confirmed in search results (expected 2026-12-09)",
+      "date": "2027-10-24",
+      "type": "legislative",
+      "note": "Elections for the full National Council and Council of States. The Federal Assembly held its December 2026 election for the 2027 President before today, so that listed date has passed.",
       "sources": [
+        {
+          "name": "ch.ch – Official Swiss federal election portal",
+          "url": "https://www.ch.ch/en/elections2023/"
+        },
         {
           "name": "Wikipedia – Bundespräsident (Schweiz)",
           "url": "https://de.wikipedia.org/wiki/Bundespr%C3%A4sident_(Schweiz)"
@@ -408,7 +429,7 @@
           "url": "https://en.wikipedia.org/wiki/List_of_next_general_elections"
         }
       ],
-      "verified": "2026-10-19"
+      "verified": "2026-12-15"
     },
     {
       "iso": "CHL",
@@ -457,15 +478,20 @@
     },
     {
       "iso": "CMR",
-      "date": "2026-12-20",
+      "date": "2027-02-07",
       "type": "legislative",
       "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/10/cameroon-sets-date-for-twice-delayed-legislative-and-local-elections"
+        },
         {
           "name": "Wikipedia: List of next general elections",
           "url": "https://en.wikipedia.org/wiki/List_of_next_general_elections"
         }
       ],
-      "verified": "2026-10-08"
+      "verified": "2026-12-15",
+      "note": "Legislative and local elections held together; postponed from 2026, and MPs' terms extended to 2026-12-20"
     },
     {
       "iso": "COD",
@@ -529,10 +555,14 @@
     },
     {
       "iso": "CPV",
-      "date": "2026-11-15",
-      "type": "presidential",
-      "note": "First round of the presidential election. The legislative election was held on 17 May 2026.",
+      "date": "2031",
+      "type": "legislative",
+      "note": "Neves won re-election outright on 15 Nov 2026; the next legislative election is due around 2031, five years after the 17 May 2026 vote.",
       "sources": [
+        {
+          "name": "Wikipedia – 2026 Cape Verdean parliamentary election",
+          "url": "https://en.wikipedia.org/wiki/2026_Cape_Verdean_parliamentary_election"
+        },
         {
           "name": "Lusa",
           "url": "https://www.lusa.pt/lusofonia/article/2026-01-19/46382037/cabo-verde-realiza-elei%C3%A7%C3%B5es-legislativas-a-17-de-maio-e-presidenciais-a-15-de-novembro"
@@ -542,7 +572,8 @@
           "url": "https://en.wikipedia.org/wiki/List_of_next_general_elections"
         }
       ],
-      "verified": "2026-10-19"
+      "verified": "2026-12-15",
+      "deadline": true
     },
     {
       "iso": "CRI",
@@ -605,11 +636,16 @@
       "type": "presidential",
       "sources": [
         {
+          "name": "Deutscher Bundestag",
+          "url": "https://www.bundestag.de/parlament/aufgaben/bundesversammlung/wahl-des-bundespraesidenten-250722"
+        },
+        {
           "name": "Wikipedia: List of next general elections",
           "url": "https://en.wikipedia.org/wiki/List_of_next_general_elections"
         }
       ],
-      "verified": "2026-10-08"
+      "verified": "2026-12-15",
+      "note": "Indirect election by the 18th Federal Convention, set by Bundestag President Klöckner on 2026-02-26"
     },
     {
       "iso": "DJI",
@@ -696,11 +732,33 @@
       "verified": "2026-10-08"
     },
     {
-      "iso": "ESP",
-      "date": "2026-11-29",
+      "iso": "ESH",
+      "date": "2031",
       "type": "legislative",
-      "note": "Snap general election announced by Pedro Sánchez on 5 Oct 2026",
       "sources": [
+        {
+          "name": "Wikipedia – 2026 Moroccan general election",
+          "url": "https://en.wikipedia.org/wiki/2026_Moroccan_general_election"
+        },
+        {
+          "name": "Wikipedia: List of next general elections",
+          "url": "https://en.wikipedia.org/wiki/List_of_next_general_elections"
+        }
+      ],
+      "verified": "2026-12-15",
+      "deadline": true,
+      "note": "Western Sahara has no elections of its own. Morocco held its last election, which covered the area it controls, on 2026-09-23. The next one is due by 2031, at the end of the five-year term; no date ha"
+    },
+    {
+      "iso": "ESP",
+      "date": "2030",
+      "type": "legislative",
+      "note": "The snap election went ahead on 29 Nov 2026 and PP and Vox won a majority. The next one is due by late 2030 at the latest, when the four-year term ends. No date has been set.",
+      "sources": [
+        {
+          "name": "LSE European Politics blog – What happened in Spain's 2026 general election?",
+          "url": "https://blogs.lse.ac.uk/europpblog/2026/12/01/what-happened-in-spains-2026-general-election/"
+        },
         {
           "name": "La Moncloa",
           "url": "https://www.lamoncloa.gob.es/lang/en/presidente/news/paginas/2026/20261005-institutional-statement.aspx"
@@ -710,7 +768,8 @@
           "url": "https://en.wikipedia.org/wiki/List_of_next_general_elections"
         }
       ],
-      "verified": "2026-10-19"
+      "verified": "2026-12-15",
+      "deadline": true
     },
     {
       "iso": "EST",
@@ -754,11 +813,17 @@
       "type": "legislative",
       "sources": [
         {
+          "name": "The Fiji Times – Pio assures election will be held on time",
+          "url": "https://www.fijitimes.com.fj/pio-assures-election-will-be-held-on-time/"
+        },
+        {
           "name": "Wikipedia: List of next general elections",
           "url": "https://en.wikipedia.org/wiki/List_of_next_general_elections"
         }
       ],
-      "verified": "2026-10-08"
+      "verified": "2026-12-15",
+      "deadline": true,
+      "note": "Latest legal polling date. Parliament is due to be dissolved on 24 Dec 2026, and the exact election date has not been announced."
     },
     {
       "iso": "FRA",
