@@ -3,14 +3,14 @@
   "name": "World Bank Open Data",
   "url": "https://data.worldbank.org/"
  },
- "fetchedAt": "2026-10-20",
+ "fetchedAt": "2026-12-21",
  "rows": [
   {
    "iso": "ABW",
-   "population": 108785,
+   "population": 109545,
    "populationYear": 2025,
-   "gdpUsd": 4167588070.29217,
-   "gdpYear": 2024,
+   "gdpUsd": 4358268324.94338,
+   "gdpYear": 2025,
    "militaryUsd": null,
    "militaryYear": null
   },
@@ -27,16 +27,16 @@
    "iso": "AGO",
    "population": 39040039,
    "populationYear": 2025,
-   "gdpUsd": 122174889423.635,
+   "gdpUsd": 121273965486.524,
    "gdpYear": 2025,
    "militaryUsd": 1459150446.30333,
    "militaryYear": 2025
   },
   {
    "iso": "ALB",
-   "population": 2349580,
+   "population": 2349622,
    "populationYear": 2025,
-   "gdpUsd": 30540188271.3421,
+   "gdpUsd": 30511562038.7526,
    "gdpYear": 2025,
    "militaryUsd": 623614024.57297,
    "militaryYear": 2025
@@ -45,7 +45,7 @@
    "iso": "AND",
    "population": 82904,
    "populationYear": 2025,
-   "gdpUsd": 4500982731.80784,
+   "gdpUsd": 4571685776.70588,
    "gdpYear": 2025,
    "militaryUsd": null,
    "militaryYear": null
@@ -54,8 +54,8 @@
    "iso": "ARE",
    "population": 11513149,
    "populationYear": 2025,
-   "gdpUsd": 552324919095.872,
-   "gdpYear": 2024,
+   "gdpUsd": 614398363861.427,
+   "gdpYear": 2025,
    "militaryUsd": 22755071477.1954,
    "militaryYear": 2014
   },
@@ -63,16 +63,16 @@
    "iso": "ARG",
    "population": 45851378,
    "populationYear": 2025,
-   "gdpUsd": 683097891618.597,
+   "gdpUsd": 685206867644.208,
    "gdpYear": 2025,
    "militaryUsd": 3875750072.35425,
    "militaryYear": 2025
   },
   {
    "iso": "ARM",
-   "population": 3086700,
+   "population": 3086600,
    "populationYear": 2025,
-   "gdpUsd": 29243452882.3545,
+   "gdpUsd": 29308526136.2756,
    "gdpYear": 2025,
    "militaryUsd": 1725213042.68086,
    "militaryYear": 2025
@@ -90,32 +90,32 @@
    "iso": "ATG",
    "population": 94209,
    "populationYear": 2025,
-   "gdpUsd": 2338196296.2963,
+   "gdpUsd": 2249425925.92593,
    "gdpYear": 2025,
    "militaryUsd": null,
    "militaryYear": null
   },
   {
    "iso": "AUS",
-   "population": 27614411,
+   "population": 27611026,
    "populationYear": 2025,
-   "gdpUsd": 1798518933689.21,
+   "gdpUsd": 1804898443663.63,
    "gdpYear": 2025,
    "militaryUsd": 35326559811.2952,
    "militaryYear": 2025
   },
   {
    "iso": "AUT",
-   "population": 9208163,
+   "population": 9206585,
    "populationYear": 2025,
-   "gdpUsd": 579470021095.418,
+   "gdpUsd": 585552838971.49,
    "gdpYear": 2025,
    "militaryUsd": 6353360557.72398,
    "militaryYear": 2025
   },
   {
    "iso": "AZE",
-   "population": 10246996,
+   "population": 10243620,
    "populationYear": 2025,
    "gdpUsd": 75937647058.8235,
    "gdpYear": 2025,
@@ -126,14 +126,14 @@
    "iso": "BDI",
    "population": 14390003,
    "populationYear": 2025,
-   "gdpUsd": 3364713864.08488,
+   "gdpUsd": 3652227649.41631,
    "gdpYear": 2025,
    "militaryUsd": 226615473.530873,
    "militaryYear": 2025
   },
   {
    "iso": "BEL",
-   "population": 11941781,
+   "population": 11919402,
    "populationYear": 2025,
    "gdpUsd": 725466462859.646,
    "gdpYear": 2025,
@@ -144,7 +144,7 @@
    "iso": "BEN",
    "population": 14814460,
    "populationYear": 2025,
-   "gdpUsd": 24566420903.5337,
+   "gdpUsd": 29088701135.9867,
    "gdpYear": 2025,
    "militaryUsd": 216913737.35984,
    "militaryYear": 2025
@@ -169,16 +169,16 @@
   },
   {
    "iso": "BGR",
-   "population": 6433302,
+   "population": 6430284,
    "populationYear": 2025,
-   "gdpUsd": 130777235529.606,
+   "gdpUsd": 131374927524.045,
    "gdpYear": 2025,
    "militaryUsd": 2589155424.30657,
    "militaryYear": 2025
   },
   {
    "iso": "BHR",
-   "population": 1600366,
+   "population": 1603260,
    "populationYear": 2025,
    "gdpUsd": 48965725531.9149,
    "gdpYear": 2025,
@@ -189,8 +189,8 @@
    "iso": "BHS",
    "population": 403033,
    "populationYear": 2025,
-   "gdpUsd": 15832800000,
-   "gdpYear": 2024,
+   "gdpUsd": 17218700000,
+   "gdpYear": 2025,
    "militaryUsd": null,
    "militaryYear": null
   },
@@ -198,14 +198,14 @@
    "iso": "BIH",
    "population": 3140095,
    "populationYear": 2025,
-   "gdpUsd": 32599982936.3931,
+   "gdpUsd": 33509972470.0722,
    "gdpYear": 2025,
    "militaryUsd": 231395167.755815,
    "militaryYear": 2025
   },
   {
    "iso": "BLR",
-   "population": 9085991,
+   "population": 9082690,
    "populationYear": 2025,
    "gdpUsd": 93397215864.198,
    "gdpYear": 2025,
@@ -216,7 +216,7 @@
    "iso": "BLZ",
    "population": 422924,
    "populationYear": 2025,
-   "gdpUsd": 3326500000,
+   "gdpUsd": 3334451637.9765,
    "gdpYear": 2025,
    "militaryUsd": 33317350,
    "militaryYear": 2025
@@ -225,8 +225,8 @@
    "iso": "BMU",
    "population": 64555,
    "populationYear": 2025,
-   "gdpUsd": 9194499000,
-   "gdpYear": 2024,
+   "gdpUsd": 9420000000,
+   "gdpYear": 2025,
    "militaryUsd": null,
    "militaryYear": null
   },
@@ -261,7 +261,7 @@
    "iso": "BRN",
    "population": 466330,
    "populationYear": 2025,
-   "gdpUsd": 15031980994.1121,
+   "gdpUsd": 14997074782.3294,
    "gdpYear": 2025,
    "militaryUsd": 560266733.742499,
    "militaryYear": 2024
@@ -270,7 +270,7 @@
    "iso": "BTN",
    "population": 796682,
    "populationYear": 2025,
-   "gdpUsd": 3579320145.13077,
+   "gdpUsd": 3654054510.01147,
    "gdpYear": 2025,
    "militaryUsd": null,
    "militaryYear": null
@@ -279,7 +279,7 @@
    "iso": "BWA",
    "population": 2562122,
    "populationYear": 2025,
-   "gdpUsd": 19928479839.4476,
+   "gdpUsd": 19926211678.7119,
    "gdpYear": 2025,
    "militaryUsd": 614353516.229317,
    "militaryYear": 2025
@@ -288,7 +288,7 @@
    "iso": "CAF",
    "population": 5513282,
    "populationYear": 2025,
-   "gdpUsd": 3066109226.40165,
+   "gdpUsd": 4816325530.55948,
    "gdpYear": 2025,
    "militaryUsd": 74185526.5873289,
    "militaryYear": 2025
@@ -297,14 +297,14 @@
    "iso": "CAN",
    "population": 41651653,
    "populationYear": 2025,
-   "gdpUsd": 2319899772425.92,
+   "gdpUsd": 2321181506741.59,
    "gdpYear": 2025,
    "militaryUsd": 37494244642.3716,
    "militaryYear": 2025
   },
   {
    "iso": "CHE",
-   "population": 9092436,
+   "population": 9087659,
    "populationYear": 2025,
    "gdpUsd": 1043529899250.92,
    "gdpYear": 2025,
@@ -342,7 +342,7 @@
    "iso": "CMR",
    "population": 29879337,
    "populationYear": 2025,
-   "gdpUsd": 58933453923.761,
+   "gdpUsd": 59240956793.7954,
    "gdpYear": 2025,
    "militaryUsd": 627467840.682397,
    "militaryYear": 2025
@@ -351,7 +351,7 @@
    "iso": "COD",
    "population": 112832473,
    "populationYear": 2025,
-   "gdpUsd": 91030531316.9936,
+   "gdpUsd": 92833570213.0598,
    "gdpYear": 2025,
    "militaryUsd": 1225252134.15196,
    "militaryYear": 2025
@@ -369,7 +369,7 @@
    "iso": "COL",
    "population": 53425635,
    "populationYear": 2025,
-   "gdpUsd": 457410034202.523,
+   "gdpUsd": 457095462916.268,
    "gdpYear": 2025,
    "militaryUsd": 14502706852.6697,
    "militaryYear": 2025
@@ -378,7 +378,7 @@
    "iso": "COM",
    "population": 882847,
    "populationYear": 2025,
-   "gdpUsd": 1814920856.27026,
+   "gdpUsd": 1795766564.23615,
    "gdpYear": 2025,
    "militaryUsd": null,
    "militaryYear": null
@@ -412,10 +412,10 @@
   },
   {
    "iso": "CUW",
-   "population": 156263,
+   "population": 157060,
    "populationYear": 2025,
-   "gdpUsd": 3561178212.2905,
-   "gdpYear": 2024,
+   "gdpUsd": 3820443872.59528,
+   "gdpYear": 2025,
    "militaryUsd": null,
    "militaryYear": null
   },
@@ -423,8 +423,8 @@
    "iso": "CYM",
    "population": 75844,
    "populationYear": 2025,
-   "gdpUsd": 7765336505.34319,
-   "gdpYear": 2024,
+   "gdpUsd": 8116592466.36987,
+   "gdpYear": 2025,
    "militaryUsd": null,
    "militaryYear": null
   },
@@ -432,14 +432,14 @@
    "iso": "CYP",
    "population": 1370754,
    "populationYear": 2025,
-   "gdpUsd": 41225787247.3309,
+   "gdpUsd": 43294241719.7725,
    "gdpYear": 2025,
    "militaryUsd": 663312501.410103,
    "militaryYear": 2025
   },
   {
    "iso": "CZE",
-   "population": 10886878,
+   "population": 10912670,
    "populationYear": 2025,
    "gdpUsd": 391026962800.475,
    "gdpYear": 2025,
@@ -448,9 +448,9 @@
   },
   {
    "iso": "DEU",
-   "population": 83491249,
+   "population": 83522129,
    "populationYear": 2025,
-   "gdpUsd": 5050922925047.05,
+   "gdpUsd": 5118495916654.89,
    "gdpYear": 2025,
    "militaryUsd": 113585948604.562,
    "militaryYear": 2025
@@ -459,7 +459,7 @@
    "iso": "DJI",
    "population": 1184076,
    "populationYear": 2025,
-   "gdpUsd": 4624533092.31886,
+   "gdpUsd": 4489378395.35001,
    "gdpYear": 2025,
    "militaryUsd": 36274835.2755161,
    "militaryYear": 2008
@@ -468,7 +468,7 @@
    "iso": "DMA",
    "population": 65871,
    "populationYear": 2025,
-   "gdpUsd": 723859259.259259,
+   "gdpUsd": 738200000,
    "gdpYear": 2025,
    "militaryUsd": null,
    "militaryYear": null
@@ -477,7 +477,7 @@
    "iso": "DNK",
    "population": 6009169,
    "populationYear": 2025,
-   "gdpUsd": 462526660468.393,
+   "gdpUsd": 470948359667.358,
    "gdpYear": 2025,
    "militaryUsd": 14948790190.9334,
    "militaryYear": 2025
@@ -513,7 +513,7 @@
    "iso": "EGY",
    "population": 118365995,
    "populationYear": 2025,
-   "gdpUsd": 365254630179.737,
+   "gdpUsd": 365254631390.544,
    "gdpYear": 2025,
    "militaryUsd": 2501747815.23096,
    "militaryYear": 2025
@@ -529,18 +529,18 @@
   },
   {
    "iso": "ESP",
-   "population": 49355143,
+   "population": 49359198,
    "populationYear": 2025,
-   "gdpUsd": 1906453309985.88,
+   "gdpUsd": 1909685061758.43,
    "gdpYear": 2025,
    "militaryUsd": 40211754089.1145,
    "militaryYear": 2025
   },
   {
    "iso": "EST",
-   "population": 1366475,
+   "population": 1365370,
    "populationYear": 2025,
-   "gdpUsd": 47030833798.5866,
+   "gdpUsd": 47317799796.1913,
    "gdpYear": 2025,
    "militaryUsd": 1575931232.09169,
    "militaryYear": 2025
@@ -549,16 +549,16 @@
    "iso": "ETH",
    "population": 135472051,
    "populationYear": 2025,
-   "gdpUsd": 126358758448.356,
+   "gdpUsd": 126358758691.674,
    "gdpYear": 2025,
    "militaryUsd": 528111206.319261,
    "militaryYear": 2025
   },
   {
    "iso": "FIN",
-   "population": 5646436,
+   "population": 5644426,
    "populationYear": 2025,
-   "gdpUsd": 317039368819.607,
+   "gdpUsd": 318410038365.098,
    "gdpYear": 2025,
    "militaryUsd": 8081582925.3435,
    "militaryYear": 2025
@@ -567,26 +567,26 @@
    "iso": "FJI",
    "population": 933154,
    "populationYear": 2025,
-   "gdpUsd": 6198013062.06553,
+   "gdpUsd": 6175050852.85705,
    "gdpYear": 2025,
    "militaryUsd": 81159432.2235739,
    "militaryYear": 2025
   },
   {
    "iso": "FRA",
-   "population": 68720337,
+   "population": 68997455,
    "populationYear": 2025,
-   "gdpUsd": 3366315927447.33,
+   "gdpUsd": 3379842729586.78,
    "gdpYear": 2025,
    "militaryUsd": 68007580714.3018,
    "militaryYear": 2025
   },
   {
    "iso": "FRO",
-   "population": 54900,
+   "population": 54862,
    "populationYear": 2025,
-   "gdpUsd": 4052937169.76536,
-   "gdpYear": 2024,
+   "gdpUsd": 4452035447.8026,
+   "gdpYear": 2025,
    "militaryUsd": null,
    "militaryYear": null
   },
@@ -594,7 +594,7 @@
    "iso": "FSM",
    "population": 113683,
    "populationYear": 2025,
-   "gdpUsd": 501797600,
+   "gdpUsd": 514520300,
    "gdpYear": 2025,
    "militaryUsd": null,
    "militaryYear": null
@@ -603,16 +603,16 @@
    "iso": "GAB",
    "population": 2593130,
    "populationYear": 2025,
-   "gdpUsd": 21427119323.2764,
+   "gdpUsd": 23752244220.0247,
    "gdpYear": 2025,
    "militaryUsd": 356111990.094242,
    "militaryYear": 2025
   },
   {
    "iso": "GBR",
-   "population": 69487000,
+   "population": 69502000,
    "populationYear": 2025,
-   "gdpUsd": 4002587541846.01,
+   "gdpUsd": 4008819486936.78,
    "gdpYear": 2025,
    "militaryUsd": 88977496940.3926,
    "militaryYear": 2025
@@ -621,7 +621,7 @@
    "iso": "GEO",
    "population": 3935766,
    "populationYear": 2025,
-   "gdpUsd": 38143612855.1367,
+   "gdpUsd": 39536648803.585,
    "gdpYear": 2025,
    "militaryUsd": 657878727.017108,
    "militaryYear": 2025
@@ -630,7 +630,7 @@
    "iso": "GHA",
    "population": 35064272,
    "populationYear": 2025,
-   "gdpUsd": 114209905278.717,
+   "gdpUsd": 114209908310.227,
    "gdpYear": 2025,
    "militaryUsd": 506651717.200633,
    "militaryYear": 2025
@@ -648,7 +648,7 @@
    "iso": "GIN",
    "population": 15099727,
    "populationYear": 2025,
-   "gdpUsd": 28346024753.2924,
+   "gdpUsd": 42451085899.5138,
    "gdpYear": 2025,
    "militaryUsd": 600539642.430641,
    "militaryYear": 2025
@@ -657,7 +657,7 @@
    "iso": "GMB",
    "population": 2822093,
    "populationYear": 2025,
-   "gdpUsd": 2593673987.53306,
+   "gdpUsd": 2801736134.52412,
    "gdpYear": 2025,
    "militaryUsd": 14738181.3404507,
    "militaryYear": 2025
@@ -666,7 +666,7 @@
    "iso": "GNB",
    "population": 2249515,
    "populationYear": 2025,
-   "gdpUsd": 2527930272.92988,
+   "gdpUsd": 2525431818.31308,
    "gdpYear": 2025,
    "militaryUsd": 22360184.3571576,
    "militaryYear": 2025
@@ -682,7 +682,7 @@
   },
   {
    "iso": "GRC",
-   "population": 10413962,
+   "population": 10369461,
    "populationYear": 2025,
    "gdpUsd": 280635521324.441,
    "gdpYear": 2025,
@@ -693,7 +693,7 @@
    "iso": "GRD",
    "population": 117303,
    "populationYear": 2025,
-   "gdpUsd": 1420173228.56948,
+   "gdpUsd": 1460345625.92593,
    "gdpYear": 2025,
    "militaryUsd": null,
    "militaryYear": null
@@ -729,7 +729,7 @@
    "iso": "GUY",
    "population": 835986,
    "populationYear": 2025,
-   "gdpUsd": 27097477218.2254,
+   "gdpUsd": 26764944844.1247,
    "gdpYear": 2025,
    "militaryUsd": 247643803.406549,
    "militaryYear": 2025
@@ -738,7 +738,7 @@
    "iso": "HKG",
    "population": 7498900,
    "populationYear": 2025,
-   "gdpUsd": 427310315921.993,
+   "gdpUsd": 427062659202.166,
    "gdpYear": 2025,
    "militaryUsd": null,
    "militaryYear": null
@@ -754,9 +754,9 @@
   },
   {
    "iso": "HRV",
-   "population": 3876200,
+   "population": 3874993,
    "populationYear": 2025,
-   "gdpUsd": 105060182186.274,
+   "gdpUsd": 106247911303.786,
    "gdpYear": 2025,
    "militaryUsd": 2101617670.28405,
    "militaryYear": 2025
@@ -765,14 +765,14 @@
    "iso": "HTI",
    "population": 11906095,
    "populationYear": 2025,
-   "gdpUsd": 32077278409.2339,
+   "gdpUsd": 32077278491.0407,
    "gdpYear": 2025,
    "militaryUsd": 39144696.9765041,
    "militaryYear": 2025
   },
   {
    "iso": "HUN",
-   "population": 9514251,
+   "population": 9513965,
    "populationYear": 2025,
    "gdpUsd": 246490213513.054,
    "gdpYear": 2025,
@@ -783,7 +783,7 @@
    "iso": "IDN",
    "population": 285721236,
    "populationYear": 2025,
-   "gdpUsd": 1445642584163.81,
+   "gdpUsd": 1445642584144.51,
    "gdpYear": 2025,
    "militaryUsd": 15025416115.2861,
    "militaryYear": 2025
@@ -801,16 +801,16 @@
    "iso": "IND",
    "population": 1463865525,
    "populationYear": 2025,
-   "gdpUsd": 3956067115771.63,
+   "gdpUsd": 3908963178796.46,
    "gdpYear": 2025,
    "militaryUsd": 92057013588.1601,
    "militaryYear": 2025
   },
   {
    "iso": "IRL",
-   "population": 5484367,
+   "population": 5475422,
    "populationYear": 2025,
-   "gdpUsd": 721701359046.313,
+   "gdpUsd": 680748080792.328,
    "gdpYear": 2025,
    "militaryUsd": 1551113417.41308,
    "militaryYear": 2025
@@ -819,7 +819,7 @@
    "iso": "IRN",
    "population": 92417681,
    "populationYear": 2025,
-   "gdpUsd": 362682115433.364,
+   "gdpUsd": 443227989277.014,
    "gdpYear": 2025,
    "militaryUsd": 7396057109.81132,
    "militaryYear": 2025
@@ -828,16 +828,16 @@
    "iso": "IRQ",
    "population": 47020774,
    "populationYear": 2025,
-   "gdpUsd": 254367293538.462,
+   "gdpUsd": 229225210891.748,
    "gdpYear": 2025,
    "militaryUsd": 6447958100.79325,
    "militaryYear": 2025
   },
   {
    "iso": "ISL",
-   "population": 392404,
+   "population": 391884,
    "populationYear": 2025,
-   "gdpUsd": 38582528789.0033,
+   "gdpUsd": 38470520937.5694,
    "gdpYear": 2025,
    "militaryUsd": 0,
    "militaryYear": 2025
@@ -846,16 +846,16 @@
    "iso": "ISR",
    "population": 10122800,
    "populationYear": 2025,
-   "gdpUsd": 610777842873.595,
+   "gdpUsd": 616594871568.678,
    "gdpYear": 2025,
    "militaryUsd": 48281256782.2613,
    "militaryYear": 2025
   },
   {
    "iso": "ITA",
-   "population": 58915656,
+   "population": 58943146,
    "populationYear": 2025,
-   "gdpUsd": 2551556954100.35,
+   "gdpUsd": 2559414630840.19,
    "gdpYear": 2025,
    "militaryUsd": 48143627462.04,
    "militaryYear": 2025
@@ -891,7 +891,7 @@
    "iso": "KAZ",
    "population": 20843754,
    "populationYear": 2025,
-   "gdpUsd": 306239209650.024,
+   "gdpUsd": 306329810665.31,
    "gdpYear": 2025,
    "militaryUsd": 1308552096.59849,
    "militaryYear": 2025
@@ -927,7 +927,7 @@
    "iso": "KIR",
    "population": 136488,
    "populationYear": 2025,
-   "gdpUsd": 349227254.158833,
+   "gdpUsd": 382771502.639539,
    "gdpYear": 2025,
    "militaryUsd": null,
    "militaryYear": null
@@ -936,7 +936,7 @@
    "iso": "KNA",
    "population": 46922,
    "populationYear": 2025,
-   "gdpUsd": 1183514814.81481,
+   "gdpUsd": 1173518518.51852,
    "gdpYear": 2025,
    "militaryUsd": null,
    "militaryYear": null
@@ -945,7 +945,7 @@
    "iso": "KOR",
    "population": 51684564,
    "populationYear": 2025,
-   "gdpUsd": 1872374961553.15,
+   "gdpUsd": 1881747723984.24,
    "gdpYear": 2025,
    "militaryUsd": 47770908937.4631,
    "militaryYear": 2025
@@ -963,7 +963,7 @@
    "iso": "LAO",
    "population": 7873046,
    "populationYear": 2025,
-   "gdpUsd": 18302970218.5902,
+   "gdpUsd": 18302970218.2848,
    "gdpYear": 2025,
    "militaryUsd": 22755619.3589915,
    "militaryYear": 2013
@@ -972,8 +972,8 @@
    "iso": "LBN",
    "population": 5849421,
    "populationYear": 2025,
-   "gdpUsd": 25971643441.3408,
-   "gdpYear": 2024,
+   "gdpUsd": 36878382491.6201,
+   "gdpYear": 2025,
    "militaryUsd": 828299104.155617,
    "militaryYear": 2025
   },
@@ -981,7 +981,7 @@
    "iso": "LBR",
    "population": 5731206,
    "populationYear": 2025,
-   "gdpUsd": 5245938900,
+   "gdpUsd": 5216000000,
    "gdpYear": 2025,
    "militaryUsd": 44210000,
    "militaryYear": 2025
@@ -990,7 +990,7 @@
    "iso": "LBY",
    "population": 7458555,
    "populationYear": 2025,
-   "gdpUsd": 48098909613.6316,
+   "gdpUsd": 44553798501.5151,
    "gdpYear": 2025,
    "militaryUsd": 1572965616.59158,
    "militaryYear": 2023
@@ -999,14 +999,14 @@
    "iso": "LCA",
    "population": 180149,
    "populationYear": 2025,
-   "gdpUsd": 2656444444.44444,
+   "gdpUsd": 2656448148.14815,
    "gdpYear": 2025,
    "militaryUsd": null,
    "militaryYear": null
   },
   {
    "iso": "LIE",
-   "population": 41024,
+   "population": 41057,
    "populationYear": 2025,
    "gdpUsd": 8905764270.4054,
    "gdpYear": 2024,
@@ -1017,7 +1017,7 @@
    "iso": "LKA",
    "population": 21756000,
    "populationYear": 2025,
-   "gdpUsd": 108825231671.196,
+   "gdpUsd": 108825231840.617,
    "gdpYear": 2025,
    "militaryUsd": 1390730987.15186,
    "militaryYear": 2025
@@ -1026,23 +1026,23 @@
    "iso": "LSO",
    "population": 2363325,
    "populationYear": 2025,
-   "gdpUsd": 2573572920.05159,
+   "gdpUsd": 2518975653.19022,
    "gdpYear": 2025,
    "militaryUsd": 39909364.8832255,
    "militaryYear": 2025
   },
   {
    "iso": "LTU",
-   "population": 2888774,
+   "population": 2889128,
    "populationYear": 2025,
-   "gdpUsd": 95210150818.3512,
+   "gdpUsd": 96175331564.9532,
    "gdpYear": 2025,
    "militaryUsd": 2952191864.26911,
    "militaryYear": 2025
   },
   {
    "iso": "LUX",
-   "population": 686970,
+   "population": 686466,
    "populationYear": 2025,
    "gdpUsd": 101157829491.107,
    "gdpYear": 2025,
@@ -1051,9 +1051,9 @@
   },
   {
    "iso": "LVA",
-   "population": 1847785,
+   "population": 1852831,
    "populationYear": 2025,
-   "gdpUsd": 48618869160.3254,
+   "gdpUsd": 49328176525.3274,
    "gdpYear": 2025,
    "militaryUsd": 1731606615.07569,
    "militaryYear": 2025
@@ -1062,7 +1062,7 @@
    "iso": "MAC",
    "population": 685900,
    "populationYear": 2025,
-   "gdpUsd": 52061007670.169,
+   "gdpUsd": 51640823381.8733,
    "gdpYear": 2025,
    "militaryUsd": null,
    "militaryYear": null
@@ -1080,7 +1080,7 @@
    "iso": "MAR",
    "population": 38430770,
    "populationYear": 2025,
-   "gdpUsd": 182374250612.28,
+   "gdpUsd": 183972813706.512,
    "gdpYear": 2025,
    "militaryUsd": 6330727244.32833,
    "militaryYear": 2025
@@ -1089,14 +1089,14 @@
    "iso": "MCO",
    "population": 38341,
    "populationYear": 2025,
-   "gdpUsd": 11125788838.2812,
-   "gdpYear": 2024,
+   "gdpUsd": 11974544303.8039,
+   "gdpYear": 2025,
    "militaryUsd": null,
    "militaryYear": null
   },
   {
    "iso": "MDA",
-   "population": 2360527,
+   "population": 2377108,
    "populationYear": 2025,
    "gdpUsd": 20351796275.2943,
    "gdpYear": 2025,
@@ -1107,7 +1107,7 @@
    "iso": "MDG",
    "population": 32740678,
    "populationYear": 2025,
-   "gdpUsd": 19620352035.7899,
+   "gdpUsd": 19478810485.9273,
    "gdpYear": 2025,
    "militaryUsd": 119676668.151526,
    "militaryYear": 2025
@@ -1116,7 +1116,7 @@
    "iso": "MDV",
    "population": 529676,
    "populationYear": 2025,
-   "gdpUsd": 7741066860.6337,
+   "gdpUsd": 7742275184.53776,
    "gdpYear": 2025,
    "militaryUsd": null,
    "militaryYear": null
@@ -1125,7 +1125,7 @@
    "iso": "MEX",
    "population": 131946900,
    "populationYear": 2025,
-   "gdpUsd": 1832641364775.52,
+   "gdpUsd": 1835039399229.88,
    "gdpYear": 2025,
    "militaryUsd": 13647711360.1699,
    "militaryYear": 2025
@@ -1134,16 +1134,16 @@
    "iso": "MHL",
    "population": 36282,
    "populationYear": 2025,
-   "gdpUsd": 308000000,
+   "gdpUsd": 303160600,
    "gdpYear": 2025,
    "militaryUsd": null,
    "militaryYear": null
   },
   {
    "iso": "MKD",
-   "population": 1820909,
+   "population": 1820509,
    "populationYear": 2025,
-   "gdpUsd": 19101199817.0174,
+   "gdpUsd": 20222114609.8816,
    "gdpYear": 2025,
    "militaryUsd": 374751246.971901,
    "militaryYear": 2025
@@ -1152,16 +1152,16 @@
    "iso": "MLI",
    "population": 25198821,
    "populationYear": 2025,
-   "gdpUsd": 30069148580.7688,
+   "gdpUsd": 30134169939.2029,
    "gdpYear": 2025,
    "militaryUsd": 952899497.833115,
    "militaryYear": 2025
   },
   {
    "iso": "MLT",
-   "population": 579704,
+   "population": 581252,
    "populationYear": 2025,
-   "gdpUsd": 27771821560.9411,
+   "gdpUsd": 27898853474.2431,
    "gdpYear": 2025,
    "militaryUsd": 124657626.965684,
    "militaryYear": 2025
@@ -1170,23 +1170,23 @@
    "iso": "MMR",
    "population": 54850648,
    "populationYear": 2025,
-   "gdpUsd": 81665773809.5238,
+   "gdpUsd": 84501873571.4286,
    "gdpYear": 2025,
    "militaryUsd": 5011272415.12673,
    "militaryYear": 2024
   },
   {
    "iso": "MNE",
-   "population": 623129,
+   "population": 623115,
    "populationYear": 2025,
-   "gdpUsd": 9232801464.79257,
+   "gdpUsd": 9343898473.94732,
    "gdpYear": 2025,
    "militaryUsd": 176544908.963743,
    "militaryYear": 2025
   },
   {
    "iso": "MNG",
-   "population": 3568978,
+   "population": 3572835,
    "populationYear": 2025,
    "gdpUsd": 25369107325.4549,
    "gdpYear": 2025,
@@ -1206,7 +1206,7 @@
    "iso": "MOZ",
    "population": 35631653,
    "populationYear": 2025,
-   "gdpUsd": 22337997046.1913,
+   "gdpUsd": 23538139595.9205,
    "gdpYear": 2025,
    "militaryUsd": 468062039.793201,
    "militaryYear": 2025
@@ -1215,7 +1215,7 @@
    "iso": "MRT",
    "population": 5315065,
    "populationYear": 2025,
-   "gdpUsd": 11679910946.4371,
+   "gdpUsd": 12358009683.1811,
    "gdpYear": 2025,
    "militaryUsd": 321759024.993279,
    "militaryYear": 2025
@@ -1224,7 +1224,7 @@
    "iso": "MUS",
    "population": 1243741,
    "populationYear": 2025,
-   "gdpUsd": 16157804491.7614,
+   "gdpUsd": 17616574588.4941,
    "gdpYear": 2025,
    "militaryUsd": 23839838.9129243,
    "militaryYear": 2025
@@ -1233,7 +1233,7 @@
    "iso": "MWI",
    "population": 22216120,
    "populationYear": 2025,
-   "gdpUsd": 14918276698.303,
+   "gdpUsd": 14139877624.6877,
    "gdpYear": 2025,
    "militaryUsd": 162819193.404249,
    "militaryYear": 2025
@@ -1242,7 +1242,7 @@
    "iso": "MYS",
    "population": 35977838,
    "populationYear": 2025,
-   "gdpUsd": 472193128644.597,
+   "gdpUsd": 472730756806.516,
    "gdpYear": 2025,
    "militaryUsd": 4933177367.16025,
    "militaryYear": 2025
@@ -1260,8 +1260,8 @@
    "iso": "NCL",
    "population": 295333,
    "populationYear": 2025,
-   "gdpUsd": 8548919387.12607,
-   "gdpYear": 2024,
+   "gdpUsd": 8643129545.15262,
+   "gdpYear": 2025,
    "militaryUsd": null,
    "militaryYear": null
   },
@@ -1269,7 +1269,7 @@
    "iso": "NER",
    "population": 27917831,
    "populationYear": 2025,
-   "gdpUsd": 21646191388.2507,
+   "gdpUsd": 21229612234.7722,
    "gdpYear": 2025,
    "militaryUsd": 488890417.555204,
    "militaryYear": 2025
@@ -1287,16 +1287,16 @@
    "iso": "NIC",
    "population": 7007502,
    "populationYear": 2025,
-   "gdpUsd": 22237167113.0916,
+   "gdpUsd": 22237175864.1121,
    "gdpYear": 2025,
    "militaryUsd": 116367344.164231,
    "militaryYear": 2025
   },
   {
    "iso": "NLD",
-   "population": 18087633,
+   "population": 18087118,
    "populationYear": 2025,
-   "gdpUsd": 1332767651100.39,
+   "gdpUsd": 1322734530824.7,
    "gdpYear": 2025,
    "militaryUsd": 28944340410.1708,
    "militaryYear": 2025
@@ -1341,7 +1341,7 @@
    "iso": "OMN",
    "population": 5494691,
    "populationYear": 2025,
-   "gdpUsd": 109604780696.23,
+   "gdpUsd": 109726984321.35,
    "gdpYear": 2025,
    "militaryUsd": 5988296488.94668,
    "militaryYear": 2025
@@ -1350,7 +1350,7 @@
    "iso": "PAK",
    "population": 255219554,
    "populationYear": 2025,
-   "gdpUsd": 407307214476.222,
+   "gdpUsd": 408629049469.252,
    "gdpYear": 2025,
    "militaryUsd": 11871380866.1054,
    "militaryYear": 2025
@@ -1359,7 +1359,7 @@
    "iso": "PAN",
    "population": 4571189,
    "populationYear": 2025,
-   "gdpUsd": 90462600000,
+   "gdpUsd": 90698788152.6334,
    "gdpYear": 2025,
    "militaryUsd": 0,
    "militaryYear": 2025
@@ -1377,7 +1377,7 @@
    "iso": "PHL",
    "population": 116786962,
    "populationYear": 2025,
-   "gdpUsd": 487086123720.417,
+   "gdpUsd": 487086127339.286,
    "gdpYear": 2025,
    "militaryUsd": 6378758229.62055,
    "militaryYear": 2025
@@ -1386,7 +1386,7 @@
    "iso": "PLW",
    "population": 17663,
    "populationYear": 2025,
-   "gdpUsd": 345000000,
+   "gdpUsd": 351677062.5,
    "gdpYear": 2025,
    "militaryUsd": null,
    "militaryYear": null
@@ -1395,16 +1395,16 @@
    "iso": "PNG",
    "population": 10762817,
    "populationYear": 2025,
-   "gdpUsd": 32498658653.8415,
+   "gdpUsd": 33105616141.1727,
    "gdpYear": 2025,
    "militaryUsd": 106480682.765567,
    "militaryYear": 2025
   },
   {
    "iso": "POL",
-   "population": 36435861,
+   "population": 36415130,
    "populationYear": 2025,
-   "gdpUsd": 1035491784197.44,
+   "gdpUsd": 1041178199053.41,
    "gdpYear": 2025,
    "militaryUsd": 46760133894.5979,
    "militaryYear": 2025
@@ -1429,9 +1429,9 @@
   },
   {
    "iso": "PRT",
-   "population": 10804871,
+   "population": 11405627,
    "populationYear": 2025,
-   "gdpUsd": 346639825141.821,
+   "gdpUsd": 348643001618.407,
    "gdpYear": 2025,
    "militaryUsd": 5861290977.59628,
    "militaryYear": 2025
@@ -1458,25 +1458,25 @@
    "iso": "PYF",
    "population": 282465,
    "populationYear": 2025,
-   "gdpUsd": 6323716355.05009,
-   "gdpYear": 2024,
+   "gdpUsd": 6888999319.43148,
+   "gdpYear": 2025,
    "militaryUsd": null,
    "militaryYear": null
   },
   {
    "iso": "QAT",
-   "population": 2972215,
+   "population": 2873401,
    "populationYear": 2025,
-   "gdpUsd": 215559615384.615,
+   "gdpUsd": 215559590919.661,
    "gdpYear": 2025,
    "militaryUsd": 15412087912.0879,
    "militaryYear": 2022
   },
   {
    "iso": "ROU",
-   "population": 19020271,
+   "population": 19042237,
    "populationYear": 2025,
-   "gdpUsd": 428677977854.826,
+   "gdpUsd": 431700170005.307,
    "gdpYear": 2025,
    "militaryUsd": 9725350362.95386,
    "militaryYear": 2025
@@ -1485,7 +1485,7 @@
    "iso": "RUS",
    "population": 143513328,
    "populationYear": 2025,
-   "gdpUsd": 2561310169358.74,
+   "gdpUsd": 2561310169359.34,
    "gdpYear": 2025,
    "militaryUsd": 190416640325.211,
    "militaryYear": 2025
@@ -1494,7 +1494,7 @@
    "iso": "RWA",
    "population": 14569341,
    "populationYear": 2025,
-   "gdpUsd": 16372132990.2271,
+   "gdpUsd": 16372132985.4512,
    "gdpYear": 2025,
    "militaryUsd": 191192499.021855,
    "militaryYear": 2025
@@ -1503,7 +1503,7 @@
    "iso": "SAU",
    "population": 36973555,
    "populationYear": 2025,
-   "gdpUsd": 1276942933333.33,
+   "gdpUsd": 1273554666666.67,
    "gdpYear": 2025,
    "militaryUsd": 83181333333.3333,
    "militaryYear": 2025
@@ -1512,7 +1512,7 @@
    "iso": "SDN",
    "population": 51662147,
    "populationYear": 2025,
-   "gdpUsd": 60162634574.4689,
+   "gdpUsd": 60162634574.4599,
    "gdpYear": 2025,
    "militaryUsd": 369443039.163841,
    "militaryYear": 2021
@@ -1521,7 +1521,7 @@
    "iso": "SEN",
    "population": 18931966,
    "populationYear": 2025,
-   "gdpUsd": 37006536238.3731,
+   "gdpUsd": 42486288397.5256,
    "gdpYear": 2025,
    "militaryUsd": 566873602.751505,
    "militaryYear": 2025
@@ -1575,16 +1575,16 @@
    "iso": "SOM",
    "population": 19654739,
    "populationYear": 2025,
-   "gdpUsd": 12995200000.2658,
+   "gdpUsd": 13234000000,
    "gdpYear": 2025,
    "militaryUsd": 199468000,
    "militaryYear": 2025
   },
   {
    "iso": "SRB",
-   "population": 6549143,
+   "population": 6549901,
    "populationYear": 2025,
-   "gdpUsd": 99953324472.9042,
+   "gdpUsd": 101547466035.235,
    "gdpYear": 2025,
    "militaryUsd": 2781295696.28539,
    "militaryYear": 2025
@@ -1602,7 +1602,7 @@
    "iso": "STP",
    "population": 240254,
    "populationYear": 2025,
-   "gdpUsd": 981293586.906408,
+   "gdpUsd": 971563700.555236,
    "gdpYear": 2025,
    "militaryUsd": null,
    "militaryYear": null
@@ -1611,14 +1611,14 @@
    "iso": "SUR",
    "population": 639850,
    "populationYear": 2025,
-   "gdpUsd": 4523657796.86421,
+   "gdpUsd": 4745177947.21276,
    "gdpYear": 2025,
    "militaryUsd": null,
    "militaryYear": null
   },
   {
    "iso": "SVK",
-   "population": 5413813,
+   "population": 5414429,
    "populationYear": 2025,
    "gdpUsd": 154530066506.895,
    "gdpYear": 2025,
@@ -1627,9 +1627,9 @@
   },
   {
    "iso": "SVN",
-   "population": 2130986,
+   "population": 2132979,
    "populationYear": 2025,
-   "gdpUsd": 79648204979.3618,
+   "gdpUsd": 80421666006.9983,
    "gdpYear": 2025,
    "militaryUsd": 1221658206.42978,
    "militaryYear": 2025
@@ -1638,7 +1638,7 @@
    "iso": "SWE",
    "population": 10596620,
    "populationYear": 2025,
-   "gdpUsd": 668998664082.081,
+   "gdpUsd": 676540484618.291,
    "gdpYear": 2025,
    "militaryUsd": 16473477206.4967,
    "militaryYear": 2025
@@ -1647,7 +1647,7 @@
    "iso": "SWZ",
    "population": 1256174,
    "populationYear": 2025,
-   "gdpUsd": 5160679612.81734,
+   "gdpUsd": 5400996516.22365,
    "gdpYear": 2025,
    "militaryUsd": 93361425.0009785,
    "militaryYear": 2025
@@ -1656,7 +1656,7 @@
    "iso": "SXM",
    "population": 43923,
    "populationYear": 2025,
-   "gdpUsd": 1887728480.44693,
+   "gdpUsd": 1894919827.03911,
    "gdpYear": 2025,
    "militaryUsd": null,
    "militaryYear": null
@@ -1672,7 +1672,7 @@
   },
   {
    "iso": "SYR",
-   "population": 25620427,
+   "population": 25731836,
    "populationYear": 2025,
    "gdpUsd": 23737634644.3994,
    "gdpYear": 2022,
@@ -1683,8 +1683,8 @@
    "iso": "TCA",
    "population": 46855,
    "populationYear": 2025,
-   "gdpUsd": 1745378000,
-   "gdpYear": 2024,
+   "gdpUsd": 1839400000,
+   "gdpYear": 2025,
    "militaryUsd": null,
    "militaryYear": null
   },
@@ -1692,7 +1692,7 @@
    "iso": "TCD",
    "population": 21003705,
    "populationYear": 2025,
-   "gdpUsd": 21472835225.4338,
+   "gdpUsd": 21465515792.7129,
    "gdpYear": 2025,
    "militaryUsd": 648809933.273715,
    "militaryYear": 2025
@@ -1710,7 +1710,7 @@
    "iso": "THA",
    "population": 71619863,
    "populationYear": 2025,
-   "gdpUsd": 577009981112.015,
+   "gdpUsd": 576949980155.284,
    "gdpYear": 2025,
    "militaryUsd": 5983978404.68406,
    "militaryYear": 2025
@@ -1737,7 +1737,7 @@
    "iso": "TLS",
    "population": 1418517,
    "populationYear": 2025,
-   "gdpUsd": 1902180257.82737,
+   "gdpUsd": 2000599600,
    "gdpYear": 2025,
    "militaryUsd": 47916000,
    "militaryYear": 2025
@@ -1746,7 +1746,7 @@
    "iso": "TON",
    "population": 103742,
    "populationYear": 2025,
-   "gdpUsd": 679218218.578017,
+   "gdpUsd": 683971011.823578,
    "gdpYear": 2025,
    "militaryUsd": null,
    "militaryYear": null
@@ -1755,7 +1755,7 @@
    "iso": "TTO",
    "population": 1367764,
    "populationYear": 2025,
-   "gdpUsd": 25942749718.4685,
+   "gdpUsd": 25925646607.4884,
    "gdpYear": 2025,
    "militaryUsd": 229899160.506055,
    "militaryYear": 2025
@@ -1764,7 +1764,7 @@
    "iso": "TUN",
    "population": 12348573,
    "populationYear": 2025,
-   "gdpUsd": 57502836548.0878,
+   "gdpUsd": 57278949476.0729,
    "gdpYear": 2025,
    "militaryUsd": 1484859113.76125,
    "militaryYear": 2025
@@ -1773,7 +1773,7 @@
    "iso": "TUR",
    "population": 85878556,
    "populationYear": 2025,
-   "gdpUsd": 1597293229287,
+   "gdpUsd": 1602859554620.12,
    "gdpYear": 2025,
    "militaryUsd": 29986711540.6008,
    "militaryYear": 2025
@@ -1782,7 +1782,7 @@
    "iso": "TUV",
    "population": 9492,
    "populationYear": 2025,
-   "gdpUsd": 57345434.7234984,
+   "gdpUsd": 70232049.2681047,
    "gdpYear": 2025,
    "militaryUsd": null,
    "militaryYear": null
@@ -1791,7 +1791,7 @@
    "iso": "TZA",
    "population": 70545865,
    "populationYear": 2025,
-   "gdpUsd": 90143496090.4411,
+   "gdpUsd": 95897488049.9796,
    "gdpYear": 2025,
    "militaryUsd": 1030461758.32071,
    "militaryYear": 2025
@@ -1800,7 +1800,7 @@
    "iso": "UGA",
    "population": 51384894,
    "populationYear": 2025,
-   "gdpUsd": 61985829288.1496,
+   "gdpUsd": 61985829290.0566,
    "gdpYear": 2025,
    "militaryUsd": 1296994464.2173,
    "militaryYear": 2025
@@ -1827,7 +1827,7 @@
    "iso": "URY",
    "population": 3384688,
    "populationYear": 2025,
-   "gdpUsd": 85347696277.6859,
+   "gdpUsd": 85346772165.8182,
    "gdpYear": 2025,
    "militaryUsd": 1954316864.68679,
    "militaryYear": 2025
@@ -1845,7 +1845,7 @@
    "iso": "UZB",
    "population": 37053428,
    "populationYear": 2025,
-   "gdpUsd": 147038081129.405,
+   "gdpUsd": 169071621507.608,
    "gdpYear": 2025,
    "militaryUsd": 1440466815.75834,
    "militaryYear": 2018
@@ -1854,7 +1854,7 @@
    "iso": "VCT",
    "population": 99924,
    "populationYear": 2025,
-   "gdpUsd": 1255222222.22222,
+   "gdpUsd": 1195514814.81481,
    "gdpYear": 2025,
    "militaryUsd": null,
    "militaryYear": null
@@ -1890,7 +1890,7 @@
    "iso": "VNM",
    "population": 101598527,
    "populationYear": 2025,
-   "gdpUsd": 514697215165.065,
+   "gdpUsd": 514697215171.937,
    "gdpYear": 2025,
    "militaryUsd": 10487302148.8671,
    "militaryYear": 2025
@@ -1899,7 +1899,7 @@
    "iso": "VUT",
    "population": 335169,
    "populationYear": 2025,
-   "gdpUsd": 1353658840.63993,
+   "gdpUsd": 1343602742.5722,
    "gdpYear": 2025,
    "militaryUsd": null,
    "militaryYear": null
@@ -1926,7 +1926,7 @@
    "iso": "ZAF",
    "population": 64747319,
    "populationYear": 2025,
-   "gdpUsd": 427184325997.307,
+   "gdpUsd": 449658292723.544,
    "gdpYear": 2025,
    "militaryUsd": 3173874329.74185,
    "militaryYear": 2025
@@ -1935,7 +1935,7 @@
    "iso": "ZMB",
    "population": 21913874,
    "populationYear": 2025,
-   "gdpUsd": 28879806220.1264,
+   "gdpUsd": 31278084482.3512,
    "gdpYear": 2025,
    "militaryUsd": 405858785.205616,
    "militaryYear": 2025
@@ -1944,7 +1944,7 @@
    "iso": "ZWE",
    "population": 16950795,
    "populationYear": 2025,
-   "gdpUsd": 51215643905.5886,
+   "gdpUsd": 48763723498.0328,
    "gdpYear": 2025,
    "militaryUsd": 159639292.706335,
    "militaryYear": 2025
